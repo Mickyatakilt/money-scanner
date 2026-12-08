@@ -123,7 +123,7 @@ DOABLE = re.compile(r"\b(writ\w*|article|blog|copy\w*|content|translat\w*|transc
   r"social media|thread|script|captions?|newsletter|email (copy|sequence)|spreadsheet|excel|google sheets?|scrap\w*|automat\w*|"
   r"python|javascript|react|website|landing page|chatbot|bot|api|plugin|wordpress|shopify|logo|banner|thumbnail|"
   r"presentation|slides|powerpoint|resume|cv|product descriptions?|listing|virtual assistant|prompt|ai)\b", re.I)
-PHYSICAL = re.compile(r"\b(dress|sewing|fashion|music(ian)?|oud|singer|dj|keynote|speaker|speech|on.?site|in.?person|physical|"
+PHYSICAL = re.compile(r"\b(draft(ing|er)|electrical|diagrams?|schematics?|hypnosis|meditation|music production|audio production|sound design|songs?|tracks?|voice.?over|mixing|mastering|medical|legal|lawyer|tax|accounting|bookkeeping|nursing|therapy|dress|sewing|fashion|music(ian)?|oud|singer|dj|keynote|speaker|speech|on.?site|in.?person|physical|"
   r"print(ed|ing)?|resin|furniture|construction|architect\w*|barndominium|structural|blueprint|cad|solidworks|autocad|revit|"
   r"3d print\w*|photograph\w*|videograph\w*|filming|delivery|driver|mechanic\w*|plumb\w*|electrician|cleaning|"
   r"data ?center layout|engineer(ing)? review|floor ?plan|interior)\b", re.I)
@@ -207,7 +207,7 @@ def ai_check(items, batch=8):
         chunk = items[b:b + batch]
         prompt = ("You are a strict checker for quick paid online jobs. The worker sits at a laptop with AI tools, wants a FIXED price "
                   "job of $10+ paid right when the work is delivered (within ~7 days), NO contests, NO prizes, NO revenue share, NO commission, "
-                  "NO trial/test work, NO pay-later, no scams, nothing that breaks a website's terms, no academic cheating, no spam. "
+                  "NO trial/test work, NO pay-later, NO work needing professional expertise, a license, engineering/medical/legal skill, or specialist audio/music/CAD tools, no scams, nothing that breaks a website's terms, no academic cheating, no spam. "
                   "For EACH job reply with a JSON array of objects "
                   '{"i":int,"verdict":"ok|risky|scam","laptop_ai_doable":bool,"pays_on_delivery":bool,"pay_looks_real":bool,"minutes_to_finish":int,"reason":"<=20 words"}. '
                   "pays_on_delivery is TRUE only if it reads like a normal fixed-price job paid when delivered. pay_looks_real is FALSE if the budget looks like a typo.\n"
@@ -232,7 +232,7 @@ def ai_check(items, batch=8):
 def draft_proposals(items):
     if not os.environ.get("GEMINI_API_KEY") or not items: return
     prompt = ("Write a short bid message (max 110 words) for each job, from a freelancer. Rules: honest, specific to the job, no invented "
-              "credentials or past clients, use [LINK TO MY SAMPLE] where a sample goes, state a delivery time, ask ONE useful question, "
+              "credentials or past clients, NEVER claim samples, portfolio, experience, or past work (the sender has none yet): instead describe exactly how the job will be done step by step, state a delivery time, ask ONE useful question, "
               "and say you start once a milestone for the full amount is funded. Friendly, plain English, no hype. Do not mention AI. "
               'Reply JSON array of {"i":int,"proposal":"..."}.\n' + json.dumps([slim(i, n) for n, i in enumerate(items)]))
     res, err = gemini(prompt)
