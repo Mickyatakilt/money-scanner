@@ -179,19 +179,31 @@ def ai_check(items):
                   + json.dumps({k: it.get(k) for k in ("title", "source", "pay", "kind", "pay_note", "description", "competition")}))
         body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                            "generationConfig": {"responseMimeType": "application/json"}}).encode()
+        txt = None
+        for attempt in range(4):   # Google sometimes answers 503 (busy): wait and retry
+            try:
+                req = urllib.request.Request(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
+                    data=body, headers={"Content-Type": "application/json"})
+                with urllib.request.urlopen(req, timeout=40) as r:
+                    txt = json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"]
+                break
+            except Exception as e:
+                err = str(e)[:80]
+                time.sleep(10 * (attempt + 1))
+        if txt is None:
+            it["ai"] = {"verdict": "unchecked", "reason": f"AI check failed: {err}"}
+            if it["tier"] == "VERIFIED": it["tier"] = "MAYBE"   # never VERIFIED without the second check
+            continue
         try:
-            req = urllib.request.Request(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
-                data=body, headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=40) as r:
-                txt = json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"]
             it["ai"] = json.loads(txt)
             if it["ai"].get("laptop_ai_doable") is False: it["tier"] = "REJECTED"; it["why_fail"].append("AI check: not doable from a laptop")
             elif it["ai"].get("verdict") == "scam": it["tier"] = "REJECTED"; it["why_fail"].append("AI check: scam - " + it["ai"].get("reason", ""))
             elif it["ai"].get("verdict") == "risky" and it["tier"] == "VERIFIED": it["tier"] = "MAYBE"
             elif it["ai"].get("verdict") == "ok" and it["tier"] == "MAYBE" and it["win_chance"] >= 0.05 and it["source"] == "Freelancer.com": it["tier"] = "VERIFIED"
         except Exception as e:
-            it["ai"] = {"verdict": "unchecked", "reason": f"AI check failed: {e}"[:80]}
+            it["ai"] = {"verdict": "unchecked", "reason": f"bad AI reply: {e}"[:80]}
+            if it["tier"] == "VERIFIED": it["tier"] = "MAYBE"
         time.sleep(5)  # stay under free-tier rate limit
 
 # ---------- REPORT ----------
