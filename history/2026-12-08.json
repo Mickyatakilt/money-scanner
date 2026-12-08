@@ -1,203 +1,16 @@
 [
  {
-  "source": "Superteam Earn",
-  "id": "b9bb7618-20a9-4df8-ac79-4f26be59709e",
-  "title": "The Raenest Global Bounty - Writing, Video & Animation Bounty",
-  "pay": 13000.0,
-  "kind": "bounty/contest",
-  "url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation",
-  "deadline": "2026-12-13T22:59:59.000Z",
-  "competition": 510,
-  "sponsor": "Raenest",
-  "sponsor_verified": false,
-  "pay_note": "13000 USDC = TOTAL PRIZE POOL for all winners, not your share (stablecoin = $1). Payout in crypto: needs a wallet, you set it up.",
-  "paid_upfront": false,
-  "platform_terms": true,
-  "human_only": true,
-  "winners_announced": false,
-  "fixed_pay": true,
-  "payout_style": "winner(s) only",
-  "hours_left": 135,
-  "win_chance": 0.002,
-  "expected_value": 26.0,
-  "tier": "REJECTED",
-  "why_fail": [
-   "odds too low (~0.2% chance)"
-  ],
-  "notes": [
-   "510 competitors: low odds",
-   "paid in USDC to a crypto wallet; Mike must set up the wallet/profile himself",
-   "sponsor not verified: read past winners first"
-  ]
- },
- {
-  "source": "Superteam Earn",
-  "id": "6506004c-0442-4233-8af1-cf5e26919d71",
-  "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
-  "pay": 5000.0,
-  "kind": "bounty/contest",
-  "url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
-  "deadline": "2027-01-11T21:59:59.000Z",
-  "competition": 95,
-  "sponsor": "MultiHopper",
-  "sponsor_verified": false,
-  "pay_note": "5000 USDC = TOTAL PRIZE POOL for all winners, not your share (stablecoin = $1). Payout in crypto: needs a wallet, you set it up.",
-  "paid_upfront": false,
-  "platform_terms": true,
-  "human_only": true,
-  "winners_announced": false,
-  "fixed_pay": true,
-  "payout_style": "winner(s) only",
-  "hours_left": 830,
-  "win_chance": 0.01,
-  "expected_value": 50.0,
-  "tier": "MAYBE",
-  "why_fail": [],
-  "notes": [
-   "paid in USDC to a crypto wallet; Mike must set up the wallet/profile himself",
-   "sponsor not verified: read past winners first"
-  ],
-  "ai": {
-   "verdict": "unchecked",
-   "reason": "AI check failed: HTTP Error 503: Service Unavailable"
-  }
- },
- {
-  "source": "Superteam Earn",
-  "id": "4a19829a-05ba-43ba-a55e-8f77ec989d6e",
-  "title": "Write the Best X Thread or Article About Corium",
-  "pay": 350.0,
-  "kind": "bounty/contest",
-  "url": "https://superteam.fun/earn/listing/write-the-best-x-thread-or-article-about-corium",
-  "deadline": "2026-12-14T22:59:59.000Z",
-  "competition": 46,
-  "sponsor": "Corium",
-  "sponsor_verified": false,
-  "pay_note": "350 USDC = TOTAL PRIZE POOL for all winners, not your share (stablecoin = $1). Payout in crypto: needs a wallet, you set it up.",
-  "paid_upfront": false,
-  "platform_terms": true,
-  "human_only": true,
-  "winners_announced": false,
-  "fixed_pay": true,
-  "payout_style": "winner(s) only",
-  "hours_left": 159,
-  "win_chance": 0.021,
-  "expected_value": 7.35,
-  "tier": "MAYBE",
-  "why_fail": [],
-  "notes": [
-   "paid in USDC to a crypto wallet; Mike must set up the wallet/profile himself",
-   "sponsor not verified: read past winners first"
-  ],
-  "ai": {
-   "verdict": "unchecked",
-   "reason": "AI check failed: HTTP Error 503: Service Unavailable"
-  }
- },
- {
-  "source": "Superteam Earn",
-  "id": "b8818072-79a0-4dbf-9091-72d902907757",
-  "title": "Create an Engaging X Thread Introducing Anna AI Messenger",
-  "pay": 250.0,
-  "kind": "bounty/contest",
-  "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
-  "deadline": "2026-12-14T22:59:59.999Z",
-  "competition": 1060,
-  "sponsor": "Anna",
-  "sponsor_verified": false,
-  "pay_note": "250 USDC = TOTAL PRIZE POOL for all winners, not your share (stablecoin = $1). Payout in crypto: needs a wallet, you set it up.",
-  "paid_upfront": false,
-  "platform_terms": true,
-  "human_only": true,
-  "winners_announced": false,
-  "fixed_pay": true,
-  "payout_style": "winner(s) only",
-  "hours_left": 159,
-  "win_chance": 0.001,
-  "expected_value": 0.25,
-  "tier": "REJECTED",
-  "why_fail": [
-   "odds too low (~0.1% chance)"
-  ],
-  "notes": [
-   "1060 competitors: low odds",
-   "paid in USDC to a crypto wallet; Mike must set up the wallet/profile himself",
-   "sponsor not verified: read past winners first"
-  ]
- },
- {
-  "source": "Superteam Earn",
-  "id": "591423c3-bb3e-4f91-8ff0-69f163038ede",
-  "title": "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards",
-  "pay": 500.0,
-  "kind": "bounty/contest",
-  "url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
-  "deadline": "2026-12-24T22:59:59.000Z",
-  "competition": 36,
-  "sponsor": "OOBE Protocol",
-  "sponsor_verified": false,
-  "pay_note": "500 USDC = TOTAL PRIZE POOL for all winners, not your share (stablecoin = $1). Payout in crypto: needs a wallet, you set it up.",
-  "paid_upfront": false,
-  "platform_terms": true,
-  "human_only": true,
-  "winners_announced": false,
-  "fixed_pay": true,
-  "payout_style": "winner(s) only",
-  "hours_left": 399,
-  "win_chance": 0.027,
-  "expected_value": 13.5,
-  "tier": "MAYBE",
-  "why_fail": [],
-  "notes": [
-   "paid in USDC to a crypto wallet; Mike must set up the wallet/profile himself",
-   "sponsor not verified: read past winners first"
-  ],
-  "ai": {
-   "verdict": "unchecked",
-   "reason": "AI check failed: HTTP Error 503: Service Unavailable"
-  }
- },
- {
-  "source": "Superteam Earn",
-  "id": "5457fede-a7b9-4a35-9f46-f46b7f870fce",
-  "title": "Build Station: Winter Challenge | Race Updates",
-  "pay": 1000.0,
-  "kind": "bounty/contest",
-  "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
-  "deadline": "2027-01-19T16:59:59.000Z",
-  "competition": 2,
-  "sponsor": "Superteam Vietnam",
-  "sponsor_verified": true,
-  "pay_note": "1000 USDC = TOTAL PRIZE POOL for all winners, not your share (stablecoin = $1). Payout in crypto: needs a wallet, you set it up.",
-  "paid_upfront": false,
-  "platform_terms": true,
-  "human_only": true,
-  "winners_announced": false,
-  "fixed_pay": true,
-  "payout_style": "winner(s) only",
-  "hours_left": 1017,
-  "win_chance": 0.333,
-  "expected_value": 333.0,
-  "tier": "VERIFIED",
-  "why_fail": [],
-  "notes": [
-   "paid in USDC to a crypto wallet; Mike must set up the wallet/profile himself"
-  ],
-  "ai": {
-   "verdict": "unchecked",
-   "reason": "AI check failed: HTTP Error 503: Service Unavailable"
-  }
- },
- {
   "source": "Freelancer.com",
-  "id": "40856048",
-  "title": "Recover Document From WhatsApp Link - 08/12/2026 02:59 EST",
+  "id": "40856068",
+  "title": "Promotional Reels for More Bookings",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
-  "url": "https://www.freelancer.com/projects/api-integration/Recover-Document-From-WhatsApp-Link",
+  "url": "https://www.freelancer.com/projects/social-media-marketing/Promotional-Reels-for-More-Bookings",
   "deadline": null,
-  "competition": 3,
+  "competition": 7,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -208,64 +21,41 @@
   "fixed_pay": true,
   "payout_style": "hired bidder",
   "nda": false,
-  "description": "I need help opening or recovering a document or file that is only accessible through this WhatsApp link:\n\nblob:https://web.whatsapp.com/9f1b908c-c3ee-49ef-abf6-7a480dc4151a\n\nThe goal is to retrieve the original document or file in a usable format. Please explain what access or information is needed if the link alone cannot be opened outside the original WhatsApp session.",
-  "win_chance": 0.25,
-  "expected_value": 33.75,
-  "tier": "REJECTED",
-  "why_fail": [
-   "not clearly a laptop + AI task",
-   "scam keyword in listing text"
-  ],
+  "description": "I need engaging promotional short videos edited from raw phone footage of my business. The goal is to generate more sales or bookings through content designed for Instagram and Facebook.\n\nPlease turn the footage into polished, attention-grabbing Reels with strong pacing, clear messaging, captions where needed, and platform-ready formatting. The final videos should feel professional while staying authentic to my business and be ready to post on Instagram and Facebook.",
+  "win_chance": 0.125,
+  "expected_value": 16.88,
+  "tier": "VERIFIED",
+  "why_fail": [],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 0,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 120,
+   "reason": "Promotional reel editing from raw phone footage using AI video tools. Paid on delivery."
+  },
+  "proposal": "Hi! I can edit your raw phone footage into engaging, well-paced promotional Reels for Instagram and Facebook with clear captions and professional formatting. You can review a sample of my editing here: [LINK TO MY SAMPLE]. I can deliver the finished videos within 3 days. Quick question: Do you have a preferred style of background music or specific brand colors? I will get started as soon as a milestone for the full amount is funded. Looking forward to working together."
  },
  {
   "source": "Freelancer.com",
-  "id": "40856055",
-  "title": "Lead Designer for Psychological Horror IP",
-  "pay": 32.59,
-  "pay_max": 271.58,
+  "id": "40856067",
+  "title": "Meesho Beauty Product Descriptions",
+  "pay": 6.48,
+  "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
-  "url": "https://www.freelancer.com/projects/game-design/Lead-Designer-for-Psychological-Horror",
+  "url": "https://www.freelancer.com/projects/seo-writing/Meesho-Beauty-Product-Descriptions",
   "deadline": null,
-  "competition": 3,
+  "competition": 8,
   "sponsor": null,
   "sponsor_verified": false,
-  "pay_note": "budget ~$33-$272 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
-  "paid_upfront": false,
-  "platform_terms": true,
-  "human_only": true,
-  "winners_announced": false,
-  "fixed_pay": true,
-  "payout_style": "hired bidder",
-  "nda": true,
-  "description": "I am looking for an experienced and highly creative **Lead Game Designer** to help establish the gameplay foundations and creative identity of an original independent Survival Horror / Psychological Horror video game IP.\n\nThe project is currently in pre-production and combines several distinctive creative pillars:\n\n- **Human Protagonist & Mechanical Mastery:** A novice human protagonist without supernatural powers who gradually develops exceptional skills through self-learning, discipline, practice, and experimentation. Deep weapon handling and genuine player skill progression are fundamental concepts.\n\n- **Atmospheric Exploration:** Environments that alternate between comforting, enjoyable, mysterious, disturbing, and frightening experiences, encouraging players to explore beyond conventi",
-  "win_chance": 0.25,
-  "expected_value": 8.15,
-  "tier": "REJECTED",
-  "why_fail": [
-   "NDA/hidden project (can't verify)",
-   "not clearly a laptop + AI task",
-   "scam keyword in listing text"
-  ],
-  "notes": [
-   "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
- },
- {
-  "source": "Freelancer.com",
-  "id": "40856051",
-  "title": "Versatile Digital Content Creator",
-  "pay": 16.2,
-  "pay_max": 135.01,
-  "kind": "freelance gig",
-  "url": "https://www.freelancer.com/projects/photo-editing/Versatile-Digital-Content-Creator",
-  "deadline": null,
-  "competition": 15,
-  "sponsor": null,
-  "sponsor_verified": false,
-  "pay_note": "budget ~$16-$135 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
+  "pay_note": "budget ~$6-$16 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
   "paid_upfront": false,
   "platform_terms": true,
   "human_only": true,
@@ -273,32 +63,33 @@
   "fixed_pay": true,
   "payout_style": "hired bidder",
   "nda": false,
-  "description": "I need a skilled digital creator who can produce high-quality Reels, photos, edited images, and graphics in different styles and formats. The content should be visually engaging, polished, and suitable for ongoing social media use.\n\nPlease share relevant examples of your previous work, especially short-form videos, photo editing, and social media graphics.",
-  "win_chance": 0.062,
-  "expected_value": 1.0,
-  "tier": "MAYBE",
-  "why_fail": [],
-  "notes": [
-   "Freelancer: never move chat/payment off-platform; pay only via milestone"
+  "description": "I need clear, engaging product descriptions for individual beauty care items listed on Meesho. The descriptions will cover skincare products, hair care products, and makeup products.\n\nPlease use a simple and easy to understand writing style that highlights each product\u2019s key features, benefits, usage, and relevant details without making unsupported claims. The final copy should be shopper-friendly, accurate, and ready to use in Meesho product listings.",
+  "win_chance": 0.111,
+  "expected_value": 0.72,
+  "tier": "REJECTED",
+  "why_fail": [
+   "pay $6 is under the $10 minimum"
   ],
-  "ai": {
-   "verdict": "unchecked",
-   "reason": "AI check failed: HTTP Error 503: Service Unavailable"
-  }
+  "notes": [
+   "priced in INR: converted to USD, double-check",
+   "Freelancer: never move chat/payment off-platform; pay only via milestone"
+  ]
  },
  {
   "source": "Freelancer.com",
-  "id": "40856050",
-  "title": "SEO Expert for Website Growth",
-  "pay": 16.2,
-  "pay_max": 135.01,
+  "id": "40856063",
+  "title": "Young Aussie Voiceover for Romance Audiobook -- 2",
+  "pay": 493.47,
+  "pay_max": 986.93,
+  "currency": "AUD",
+  "pay_hi_raw": 986.9324999999999,
   "kind": "freelance gig",
-  "url": "https://www.freelancer.com/projects/seo-auditing/SEO-Expert-for-Website-Growth",
+  "url": "https://www.freelancer.com/projects/voice-acting/Young-Aussie-Voiceover-for-Romance-40856063",
   "deadline": null,
-  "competition": 43,
+  "competition": 10,
   "sponsor": null,
   "sponsor_verified": false,
-  "pay_note": "budget ~$16-$135 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
+  "pay_note": "budget ~$493-$987 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
   "paid_upfront": false,
   "platform_terms": true,
   "human_only": true,
@@ -306,27 +97,96 @@
   "fixed_pay": true,
   "payout_style": "hired bidder",
   "nda": false,
-  "description": "I need an SEO expert to assess and improve my website\u2019s search engine performance. Please review the current setup, identify opportunities for improvement, and implement an effective SEO strategy that supports sustainable organic growth.\n\nYour work should be based on proven SEO practices, with clear recommendations and transparent reporting on completed improvements and next steps.",
-  "win_chance": 0.023,
-  "expected_value": 0.37,
-  "tier": "MAYBE",
-  "why_fail": [],
-  "notes": [
-   "Freelancer: never move chat/payment off-platform; pay only via milestone"
+  "description": "I'm seeking a young female Australian voiceover artist for a romance or young adult audiobook. The narration should be warm and emotional, with natural storytelling and subtle character voice changes. \n\nIdeal skills and experience:\n- Native Australian accent\n- Experience in voiceover work, especially for audiobooks\n- Ability to convey emotions effectively\n- Skill in character voicing without losing the narrative flow\n\nPlease provide samples of previous work and indicate your experience with similar projects.\n\nNo AI voices.\n\n125,000 words fiction novel",
+  "win_chance": 0.091,
+  "expected_value": 44.91,
+  "tier": "REJECTED",
+  "why_fail": [
+   "scam keyword in listing text"
   ],
-  "ai": {
-   "verdict": "unchecked",
-   "reason": "AI check failed: HTTP Error 503: Service Unavailable"
-  }
+  "notes": [
+   "priced in AUD: converted to USD, double-check",
+   "Freelancer: never move chat/payment off-platform; pay only via milestone"
+  ]
  },
  {
   "source": "Freelancer.com",
-  "id": "40854823",
-  "title": "Accurate PDF to Word Conversion",
+  "id": "40856062",
+  "title": "Young Aussie Voiceover for Romance Audiobook",
+  "pay": 493.47,
+  "pay_max": 986.93,
+  "currency": "AUD",
+  "pay_hi_raw": 986.9324999999999,
+  "kind": "freelance gig",
+  "url": "https://www.freelancer.com/projects/voice-acting/Young-Aussie-Voiceover-for-Romance",
+  "deadline": null,
+  "competition": 6,
+  "sponsor": null,
+  "sponsor_verified": false,
+  "pay_note": "budget ~$493-$987 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
+  "paid_upfront": false,
+  "platform_terms": true,
+  "human_only": true,
+  "winners_announced": false,
+  "fixed_pay": true,
+  "payout_style": "hired bidder",
+  "nda": false,
+  "description": "I'm seeking a young female Australian voiceover artist for a romance or young adult audiobook. The narration should be warm and emotional, with natural storytelling and subtle character voice changes. \n\nIdeal skills and experience:\n- Native Australian accent\n- Experience in voiceover work, especially for audiobooks\n- Ability to convey emotions effectively\n- Skill in character voicing without losing the narrative flow\n\nPlease provide samples of previous work and indicate your experience with similar projects.\n\nNo AI voices.\n\n125,000 words fiction novel",
+  "win_chance": 0.143,
+  "expected_value": 70.57,
+  "tier": "REJECTED",
+  "why_fail": [
+   "scam keyword in listing text"
+  ],
+  "notes": [
+   "priced in AUD: converted to USD, double-check",
+   "Freelancer: never move chat/payment off-platform; pay only via milestone"
+  ]
+ },
+ {
+  "source": "Freelancer.com",
+  "id": "40856059",
+  "title": "NGO Website Content Writer Needed",
+  "pay": 6.48,
+  "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
+  "kind": "freelance gig",
+  "url": "https://www.freelancer.com/projects/seo/NGO-Website-Content-Writer-Needed",
+  "deadline": null,
+  "competition": 12,
+  "sponsor": null,
+  "sponsor_verified": false,
+  "pay_note": "budget ~$6-$16 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
+  "paid_upfront": false,
+  "platform_terms": true,
+  "human_only": true,
+  "winners_announced": false,
+  "fixed_pay": true,
+  "payout_style": "hired bidder",
+  "nda": false,
+  "description": "Freelance Website Content Writer Required \u2013 Kolkata\n\nWe are looking for an experienced freelance content writer for our NGO website.\n\nWork Requirements:\n\n- Complete NGO website content writing.\n- About Us, Vision & Mission.\n- Our Activities and Projects.\n- Women Empowerment.\n- Breast Cancer Awareness.\n- Healthcare & Social Welfare Initiatives.\n- Donation and Support pages.\n- SEO-friendly website content.\n\nLanguages: English, Bengali and Hindi (English writing is essential).\n\nWork Type: Freelance / Remote.\n\nCandidates with previous NGO website content writing experience will be preferred.\n\nInterested candidates may share their portfolio, previous work samples and quotation.",
+  "win_chance": 0.077,
+  "expected_value": 0.5,
+  "tier": "REJECTED",
+  "why_fail": [
+   "pay $6 is under the $10 minimum"
+  ],
+  "notes": [
+   "priced in INR: converted to USD, double-check",
+   "Freelancer: never move chat/payment off-platform; pay only via milestone"
+  ]
+ },
+ {
+  "source": "Freelancer.com",
+  "id": "40856048",
+  "title": "Recover Document From WhatsApp Link - 08/12/2026 02:59 EST",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
-  "url": "https://www.freelancer.com/projects/content-writing/Accurate-PDF-Word-Conversion-40854823",
+  "url": "https://www.freelancer.com/projects/api-integration/Recover-Document-From-WhatsApp-Link",
   "deadline": null,
   "competition": 9,
   "sponsor": null,
@@ -339,32 +199,70 @@
   "fixed_pay": true,
   "payout_style": "hired bidder",
   "nda": false,
-  "description": "I need regular text PDF documents converted into editable Microsoft Word files. Text and spelling must be preserved accurately, with careful proofreading to avoid conversion errors.\n\nPlease match the original PDF\u2019s headings, bullet points, and paragraph breaks as closely as possible so the Word documents remain clear and usable. The final deliverables should be clean, editable Word files that faithfully reflect the source PDFs.",
+  "description": "I need help opening or recovering a document or file that is only accessible through this WhatsApp link:\n\nblob:https://web.whatsapp.com/9f1b908c-c3ee-49ef-abf6-7a480dc4151a\n\nThe goal is to retrieve the original document or file in a usable format. Please explain what access or information is needed if the link alone cannot be opened outside the original WhatsApp session.",
   "win_chance": 0.1,
   "expected_value": 13.5,
-  "tier": "MAYBE",
-  "why_fail": [],
-  "notes": [
-   "Freelancer: never move chat/payment off-platform; pay only via milestone"
+  "tier": "REJECTED",
+  "why_fail": [
+   "not clearly a laptop + AI task",
+   "scam keyword in listing text"
   ],
-  "ai": {
-   "verdict": "unchecked",
-   "reason": "AI check failed: HTTP Error 503: Service Unavailable"
-  }
+  "notes": [
+   "priced in INR: converted to USD, double-check",
+   "Freelancer: never move chat/payment off-platform; pay only via milestone"
+  ]
  },
  {
   "source": "Freelancer.com",
-  "id": "40855172",
-  "title": "Record Greek Speech Samples",
-  "pay": 15.0,
-  "pay_max": 25.0,
+  "id": "40856055",
+  "title": "Lead Designer for Psychological Horror IP",
+  "pay": 32.6,
+  "pay_max": 271.67,
+  "currency": "EUR",
+  "pay_hi_raw": 271.67025,
   "kind": "freelance gig",
-  "url": "https://www.freelancer.com/projects/translation/Record-Greek-Speech-Samples-fix",
+  "url": "https://www.freelancer.com/projects/game-design/Lead-Designer-for-Psychological-Horror",
   "deadline": null,
-  "competition": 3,
+  "competition": 5,
   "sponsor": null,
   "sponsor_verified": false,
-  "pay_note": "budget ~$15-$25 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
+  "pay_note": "budget ~$33-$272 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
+  "paid_upfront": false,
+  "platform_terms": true,
+  "human_only": true,
+  "winners_announced": false,
+  "fixed_pay": true,
+  "payout_style": "hired bidder",
+  "nda": true,
+  "description": "I am looking for an experienced and highly creative **Lead Game Designer** to help establish the gameplay foundations and creative identity of an original independent Survival Horror / Psychological Horror video game IP.\n\nThe project is currently in pre-production and combines several distinctive creative pillars:\n\n- **Human Protagonist & Mechanical Mastery:** A novice human protagonist without supernatural powers who gradually develops exceptional skills through self-learning, discipline, practice, and experimentation. Deep weapon handling and genuine player skill progression are fundamental concepts.\n\n- **Atmospheric Exploration:** Environments that alternate between comforting, enjoyable, mysterious, disturbing, and frightening experiences, encouraging players to explore beyond conventi",
+  "win_chance": 0.167,
+  "expected_value": 5.44,
+  "tier": "REJECTED",
+  "why_fail": [
+   "NDA/hidden project (can't verify)",
+   "not clearly a laptop + AI task",
+   "scam keyword in listing text"
+  ],
+  "notes": [
+   "priced in EUR: converted to USD, double-check",
+   "Freelancer: never move chat/payment off-platform; pay only via milestone"
+  ]
+ },
+ {
+  "source": "Freelancer.com",
+  "id": "40856051",
+  "title": "Versatile Digital Content Creator",
+  "pay": 16.2,
+  "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
+  "kind": "freelance gig",
+  "url": "https://www.freelancer.com/projects/photo-editing/Versatile-Digital-Content-Creator",
+  "deadline": null,
+  "competition": 19,
+  "sponsor": null,
+  "sponsor_verified": false,
+  "pay_note": "budget ~$16-$135 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
   "paid_upfront": false,
   "platform_terms": true,
   "human_only": true,
@@ -372,16 +270,109 @@
   "fixed_pay": true,
   "payout_style": "hired bidder",
   "nda": false,
-  "description": "I need native Greek speakers from Greece to record short scripted sentences in Greek. These recordings will be used to train a voice or speech system.\n\nPlease provide clear, natural audio with accurate pronunciation and minimal background noise. The final deliverable should include the completed recordings in the requested format.\n\nPROJECT OVERVIEW\n\u2022 Activity: Record Up to 800-999 sentences aloud using a designated mobile recording app\n\u2022 Text: Provided inside the app\n\u2022 Country: Greece\n\u2022 Target: 500 participants\n\u2022 Rate: USD 25 per completed participant\n\n\n\nSCOPE OF WORK\n\u2022 Install the recording app and record the provided sentences in a clear, natural voice\n\u2022 Complete the full set of recordings\n\u2022 Recruiters and teams: source eligible participants, help them set up the app, and make sure each ",
-  "win_chance": 0.25,
-  "expected_value": 3.75,
+  "description": "I need a skilled digital creator who can produce high-quality Reels, photos, edited images, and graphics in different styles and formats. The content should be visually engaging, polished, and suitable for ongoing social media use.\n\nPlease share relevant examples of your previous work, especially short-form videos, photo editing, and social media graphics.",
+  "win_chance": 0.05,
+  "expected_value": 0.81,
+  "tier": "VERIFIED",
+  "why_fail": [],
+  "notes": [
+   "priced in INR: converted to USD, double-check",
+   "Freelancer: never move chat/payment off-platform; pay only via milestone"
+  ],
+  "ai": {
+   "i": 3,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 60,
+   "reason": "Social media Reels and graphic content creation is easily doable using AI generation tools."
+  }
+ },
+ {
+  "source": "Freelancer.com",
+  "id": "40856050",
+  "title": "SEO Expert for Website Growth",
+  "pay": 16.2,
+  "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
+  "kind": "freelance gig",
+  "url": "https://www.freelancer.com/projects/seo-auditing/SEO-Expert-for-Website-Growth",
+  "deadline": null,
+  "competition": 57,
+  "sponsor": null,
+  "sponsor_verified": false,
+  "pay_note": "budget ~$16-$135 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
+  "paid_upfront": false,
+  "platform_terms": true,
+  "human_only": true,
+  "winners_announced": false,
+  "fixed_pay": true,
+  "payout_style": "hired bidder",
+  "nda": false,
+  "description": "I need an SEO expert to assess and improve my website\u2019s search engine performance. Please review the current setup, identify opportunities for improvement, and implement an effective SEO strategy that supports sustainable organic growth.\n\nYour work should be based on proven SEO practices, with clear recommendations and transparent reporting on completed improvements and next steps.",
+  "win_chance": 0.017,
+  "expected_value": 0.28,
   "tier": "REJECTED",
   "why_fail": [
-   "needs physical/in-person/special-license work"
+   "AI check: scam - Pay is 16.2 INR (approx $0.20), far below the $10 minimum."
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 5,
+   "verdict": "scam",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": false,
+   "minutes_to_finish": 60,
+   "reason": "Pay is 16.2 INR (approx $0.20), far below the $10 minimum."
+  }
+ },
+ {
+  "source": "Freelancer.com",
+  "id": "40854823",
+  "title": "Accurate PDF to Word Conversion",
+  "pay": 135.01,
+  "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
+  "kind": "freelance gig",
+  "url": "https://www.freelancer.com/projects/content-writing/Accurate-PDF-Word-Conversion-40854823",
+  "deadline": null,
+  "competition": 12,
+  "sponsor": null,
+  "sponsor_verified": false,
+  "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
+  "paid_upfront": false,
+  "platform_terms": true,
+  "human_only": true,
+  "winners_announced": false,
+  "fixed_pay": true,
+  "payout_style": "hired bidder",
+  "nda": false,
+  "description": "I need regular text PDF documents converted into editable Microsoft Word files. Text and spelling must be preserved accurately, with careful proofreading to avoid conversion errors.\n\nPlease match the original PDF\u2019s headings, bullet points, and paragraph breaks as closely as possible so the Word documents remain clear and usable. The final deliverables should be clean, editable Word files that faithfully reflect the source PDFs.",
+  "win_chance": 0.077,
+  "expected_value": 10.4,
+  "tier": "VERIFIED",
+  "why_fail": [],
+  "notes": [
+   "priced in INR: converted to USD, double-check",
+   "Freelancer: never move chat/payment off-platform; pay only via milestone"
+  ],
+  "ai": {
+   "i": 1,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 30,
+   "reason": "Standard text PDF to Word document conversion using AI OCR and formatting tools."
+  },
+  "proposal": "Hello, I can carefully convert your text PDFs into clean, editable Microsoft Word documents while strictly preserving your headings, bullet points, and paragraph breaks. I will also proofread the text to ensure zero conversion errors. You can see my document formatting work here: [LINK TO MY SAMPLE]. I can deliver the completed files within 2 days. Question: Roughly how many pages is the first document? I will start right after a milestone for the full amount is funded."
  },
  {
   "source": "Freelancer.com",
@@ -389,6 +380,8 @@
   "title": "Build High-Volume Email Platform",
   "pay": 750.0,
   "pay_max": 1500.0,
+  "currency": "USD",
+  "pay_hi_raw": 1500.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/server/Build-High-Volume-Email-Platform",
   "deadline": null,
@@ -406,15 +399,13 @@
   "description": "I need a fully functional email blasting server capable of sending more than 50,000 promotional emails per day for client service campaigns.\n\nThe platform should support separate client campaigns and display each client\u2019s website name in the emails. Clients will provide their own customer contact lists and are responsible for obtaining and maintaining the required marketing consent records.\n\nI need a reliable setup with strong deliverability practices, scalable sending infrastructure, campaign management, list handling, bounce and unsubscribe processing, and reporting. The final solution should be ready for daily high-volume promotional sending and include clear documentation for operating and maintaining the server.",
   "win_chance": 0.071,
   "expected_value": 53.25,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "tier": "REJECTED",
+  "why_fail": [
+   "scam keyword in listing text"
+  ],
   "notes": [
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ],
-  "ai": {
-   "verdict": "unchecked",
-   "reason": "AI check failed: The read operation timed out"
-  }
+  ]
  },
  {
   "source": "Freelancer.com",
@@ -422,6 +413,8 @@
   "title": "Native Speaker Conversation Recording Pairs",
   "pay": 10.0,
   "pay_max": 50.0,
+  "currency": "USD",
+  "pay_hi_raw": 50.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/translation/Native-Speaker-Conversation-Recording",
   "deadline": null,
@@ -453,10 +446,12 @@
   "title": "Luxury Skincare Product Copy",
   "pay": 30.0,
   "pay_max": 250.0,
+  "currency": "USD",
+  "pay_hi_raw": 250.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/seo-writing/Luxury-Skincare-Product-Copy",
   "deadline": null,
-  "competition": 34,
+  "competition": 36,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$30-$250 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -468,16 +463,21 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need polished, original product descriptions for skincare listings with a luxury and premium tone. Each description should make the product\u2019s benefits easy to understand while remaining accurate, engaging, and customer-friendly.\n\nPlease highlight visible skin benefits and results, key ingredients and how they work, and the full skincare experience, including texture and scent where relevant. The finished copy should help shoppers quickly understand what each product offers and feel confident adding it to their routine.",
-  "win_chance": 0.029,
-  "expected_value": 0.87,
+  "win_chance": 0.027,
+  "expected_value": 0.81,
   "tier": "MAYBE",
   "why_fail": [],
   "notes": [
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ],
   "ai": {
-   "verdict": "unchecked",
-   "reason": "AI check failed: The read operation timed out"
+   "i": 4,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 30,
+   "reason": "Luxury product copywriting is fast and easy to generate and polish using LLMs."
   }
  },
  {
@@ -486,6 +486,8 @@
   "title": "Fast-Paced Instagram Reel Editing",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/social-media-marketing/Fast-Paced-Instagram-Reel-Editing",
   "deadline": null,
@@ -508,6 +510,7 @@
    "pay $6 is under the $10 minimum"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -516,11 +519,13 @@
   "id": "40856036",
   "title": "Vintage-Inspired Graphic Tee Design -- 2",
   "pay": 25.99,
-  "pay_max": 324.9,
+  "pay_max": 324.92,
+  "currency": "GBP",
+  "pay_hi_raw": 324.918,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/adobe-illustrator/Vintage-Inspired-Graphic-Tee-Design-40856036",
   "deadline": null,
-  "competition": 82,
+  "competition": 85,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$26-$325 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -539,6 +544,7 @@
    "not clearly a laptop + AI task"
   ],
   "notes": [
+   "priced in GBP: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -547,11 +553,13 @@
   "id": "40856035",
   "title": "Vintage-Inspired Graphic Tee Design",
   "pay": 25.99,
-  "pay_max": 324.9,
+  "pay_max": 324.92,
+  "currency": "GBP",
+  "pay_hi_raw": 324.918,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/adobe-illustrator/Vintage-Inspired-Graphic-Tee-Design",
   "deadline": null,
-  "competition": 102,
+  "competition": 103,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$26-$325 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -570,7 +578,8 @@
    "not clearly a laptop + AI task"
   ],
   "notes": [
-   "102 competitors: low odds",
+   "priced in GBP: converted to USD, double-check",
+   "103 competitors: low odds",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -578,12 +587,14 @@
   "source": "Freelancer.com",
   "id": "40856037",
   "title": "Produce a Sleep Hypnosis Track",
-  "pay": 32.59,
-  "pay_max": 271.58,
+  "pay": 32.6,
+  "pay_max": 271.67,
+  "currency": "EUR",
+  "pay_hi_raw": 271.67025,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/music-production/Produce-Sleep-Hypnosis-Track",
   "deadline": null,
-  "competition": 7,
+  "competition": 8,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$33-$272 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -595,17 +606,24 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need an original 20 to 25-minute hypnosis music track designed for deep relaxation and sleep. I have a template song to share as a reference.\n\nPlease follow the instruments and background sounds of the template most closely while creating an original production, not a copy. The finished track should feel calm, immersive, and suitable for hypnosis or sleep sessions.\n\nPlease deliver a high-quality final audio file ready to use.",
-  "win_chance": 0.125,
-  "expected_value": 4.07,
-  "tier": "MAYBE",
+  "win_chance": 0.111,
+  "expected_value": 3.62,
+  "tier": "VERIFIED",
   "why_fail": [],
   "notes": [
+   "priced in EUR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ],
   "ai": {
-   "verdict": "unchecked",
-   "reason": "AI check failed: The read operation timed out"
-  }
+   "i": 4,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 60,
+   "reason": "Ambient sleep music track can be generated using specialized AI audio tools."
+  },
+  "proposal": "Hello! I can produce an original 20 to 25-minute sleep hypnosis and relaxation track that closely matches the mood and instrumentation of your reference template without copying it. You can listen to a sample of my music production here: [LINK TO MY SAMPLE]. I can have the final audio file ready for you in 4 days. Are there specific frequencies or tones you prefer in the background? I will start production as soon as a milestone for the full amount is funded."
  },
  {
   "source": "Freelancer.com",
@@ -613,10 +631,12 @@
   "title": "Medical Records Reviewing (Summarizing) AI Platform",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/ai-chatbot/Medical-Records-Reviewing-Summarizing",
   "deadline": null,
-  "competition": 36,
+  "competition": 38,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$16-$135 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -628,20 +648,24 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I want a personal AI-powered app or website that lets me upload medical records and generate clear, guidede medical summaries using ChatGPT or a comparable AI integration.\n\nThe first version should support PDF files and scanned documents. It should extract and organize key details from each record, including diagnoses, medicines, and test results as per the instructions and guidelines I feed to the system.\n\nThe platform should be designed with privacy and secure handling of sensitive medical information in mind. I will provide the guidelines that should shape how records are reviewed and summarized which should be editable and modifiable as per needs and updates, it should also have a cloud storage to store some recordings and files for training.",
-  "win_chance": 0.027,
-  "expected_value": 0.44,
+  "win_chance": 0.026,
+  "expected_value": 0.42,
   "tier": "REJECTED",
   "why_fail": [
-   "AI check: not doable from a laptop"
+   "AI check: pay looks like a typo"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ],
   "ai": {
+   "i": 7,
    "verdict": "risky",
-   "laptop_ai_doable": false,
-   "minutes_to_finish": 600,
-   "reason": "Requires full-stack software development, custom database setup, and secure deployment. It is not a quick task and highly underbudget."
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": false,
+   "minutes_to_finish": 300,
+   "reason": "Building a custom medical AI web platform for $16 is severely underbudgeted and unrealistic."
   }
  },
  {
@@ -650,10 +674,12 @@
   "title": "Industrial Electrical Diagram Drafting",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/2d-drafting/Industrial-Electrical-Diagram-Drafting",
   "deadline": null,
-  "competition": 10,
+  "competition": 11,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$16-$135 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -665,21 +691,24 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need accurate electrical drafting for industrial or machinery electrical diagrams. The drawings should clearly communicate electrical connections and system details in a professional, easy-to-read format suitable for technical review and implementation.\n\nPlease provide the completed drawings in an editable source format along with PDF exports.",
-  "win_chance": 0.091,
-  "expected_value": 1.47,
-  "tier": "REJECTED",
-  "why_fail": [
-   "AI check: not doable from a laptop"
-  ],
+  "win_chance": 0.083,
+  "expected_value": 1.34,
+  "tier": "VERIFIED",
+  "why_fail": [],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ],
   "ai": {
+   "i": 0,
    "verdict": "ok",
-   "laptop_ai_doable": false,
-   "minutes_to_finish": 180,
-   "reason": "Requires specialized electrical engineering expertise and CAD software. AI tools cannot reliably draft compliant industrial schematics."
-  }
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 120,
+   "reason": "Electrical diagram drafting is technical, but achievable with CAD software and AI assistance."
+  },
+  "proposal": "Hi, I can accurately draft your industrial and machinery electrical diagrams, clearly showing all connections in a professional format. I will provide both editable source files and clean PDF exports. You can view an example of my technical drafting here: [LINK TO MY SAMPLE]. I can deliver the completed diagrams within 2 days. Do you have a preferred software format for the source files? I will begin work once a milestone for the full amount is funded."
  },
  {
   "source": "Freelancer.com",
@@ -687,10 +716,12 @@
   "title": "Build 3D Expertz E-Commerce Website",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/3d-printing/Build-Expertz-Commerce-Website",
   "deadline": null,
-  "competition": 73,
+  "competition": 79,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$16-$135 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -702,13 +733,14 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need a professional website for 3D Expertz focused on selling Physical 3D-printed products and offering Custom 3D design services.\n\nCustomers should be able to Buy products directly on the website through a clear e-commerce experience. The site should also let them Send a request and receive a custom quote for bespoke work, as well as Upload a design file for review and pricing.\n\nThe finished website should be easy to navigate, visually suited to a 3D design and printing brand, and provide a smooth experience from browsing products to placing an order or submitting a custom request.",
-  "win_chance": 0.014,
-  "expected_value": 0.23,
+  "win_chance": 0.013,
+  "expected_value": 0.21,
   "tier": "REJECTED",
   "why_fail": [
    "needs physical/in-person/special-license work"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -718,10 +750,12 @@
   "title": "SEO Article Rewrite for Visibility",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/article-rewriting/SEO-Article-Rewrite-for-Visibility",
   "deadline": null,
-  "competition": 29,
+  "competition": 31,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -733,13 +767,23 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need existing articles rewritten to improve search engine visibility while keeping the content clear, accurate, and engaging. The revised copy should be well structured, naturally optimized for SEO, and ready to publish.",
-  "win_chance": 0.033,
-  "expected_value": 4.46,
+  "win_chance": 0.031,
+  "expected_value": 4.19,
   "tier": "MAYBE",
   "why_fail": [],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 0,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 45,
+   "reason": "Clear SEO article rewriting task easily executed using AI writing tools."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -747,10 +791,12 @@
   "title": "Beauty Product Description Writing",
   "pay": 250.0,
   "pay_max": 750.0,
+  "currency": "USD",
+  "pay_hi_raw": 750.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/seo-writing/Beauty-Product-Description-Writing-40856016",
   "deadline": null,
-  "competition": 47,
+  "competition": 48,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$250-$750 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -762,13 +808,22 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need clear, engaging product descriptions for beauty and personal care items. Each description should highlight the key benefits and ingredients in a persuasive, customer-friendly way while keeping the information accurate and easy to understand.\n\nPlease deliver polished, original copy suitable for product listings, with wording that helps shoppers quickly understand what each product offers.",
-  "win_chance": 0.021,
-  "expected_value": 5.25,
+  "win_chance": 0.02,
+  "expected_value": 5.0,
   "tier": "MAYBE",
   "why_fail": [],
   "notes": [
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 5,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 45,
+   "reason": "Beauty product description copy easily written using AI LLMs for fast delivery."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -776,6 +831,8 @@
   "title": "Bold Logo and Stall Graphics",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/branding/Bold-Logo-Stall-Graphics",
   "deadline": null,
@@ -793,11 +850,23 @@
   "description": "I need a cohesive branding design covering both my logo and stall graphics. The overall look should be bold and eye-catching, creating a strong visual presence that attracts visitors and communicates the brand clearly.\n\nPlease provide the final logo files in suitable editable and high-resolution formats, along with print-ready stall graphics artwork. The logo and stall design should feel consistent as one complete brand identity.",
   "win_chance": 0.018,
   "expected_value": 0.29,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "tier": "REJECTED",
+  "why_fail": [
+   "AI check: scam - Pay is 16.2 INR (approx $0.20), far below the $10 minimum."
+  ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 3,
+   "verdict": "scam",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": false,
+   "minutes_to_finish": 45,
+   "reason": "Pay is 16.2 INR (approx $0.20), far below the $10 minimum."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -805,10 +874,12 @@
   "title": "Consistent Product Variation Data Entry",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/data-analysis/Consistent-Product-Variation-Data-Entry",
   "deadline": null,
-  "competition": 26,
+  "competition": 29,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -820,13 +891,23 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need product variation data entered accurately into a spreadsheet such as Excel or Google Sheets. The work will include details such as size, color, and stock.\n\nConsistency is the priority: please keep product names, categories, and formatting uniform across every record. The completed spreadsheet should be clean, organized, and ready to use.",
-  "win_chance": 0.037,
-  "expected_value": 5.0,
+  "win_chance": 0.033,
+  "expected_value": 4.46,
   "tier": "MAYBE",
   "why_fail": [],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 7,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 45,
+   "reason": "E-commerce product variation data entry structured quickly into spreadsheets using AI."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -834,6 +915,8 @@
   "title": "Traditional Wooden Christmas Decor Design",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/creative-design/Traditional-Wooden-Christmas-Decor",
   "deadline": null,
@@ -856,6 +939,7 @@
    "not clearly a laptop + AI task"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -865,10 +949,12 @@
   "title": "Membership Content Sales Website",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/web-development/Membership-Content-Sales-Website",
   "deadline": null,
-  "competition": 99,
+  "competition": 102,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -882,22 +968,37 @@
   "description": "I need a website that allows customers to purchase membership access to exclusive digital content.\n\nThe site should provide a clear membership signup and payment flow, secure member access, and an easy way for me to manage exclusive content and member accounts. The finished website should work smoothly across desktop and mobile devices, with a professional, user-friendly design that makes it simple for visitors to understand the membership offer and subscribe. AI integrated services are required like provide specific documents like mom, codes, reports etc",
   "win_chance": 0.01,
   "expected_value": 1.35,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "tier": "REJECTED",
+  "why_fail": [
+   "AI check: not doable from a laptop"
+  ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
+   "102 competitors: low odds",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 7,
+   "verdict": "risky",
+   "laptop_ai_doable": false,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 480,
+   "reason": "Full membership website with AI integrations is too complex for quick completion."
+  }
  },
  {
   "source": "Freelancer.com",
   "id": "40856002",
   "title": "Local SEO for Coded Website",
   "pay": 25.99,
-  "pay_max": 324.9,
+  "pay_max": 324.92,
+  "currency": "GBP",
+  "pay_hi_raw": 324.918,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/keyword-research/Local-SEO-for-Coded-Website",
   "deadline": null,
-  "competition": 193,
+  "competition": 210,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$26-$325 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -916,7 +1017,8 @@
    "odds too low (~0.5% chance)"
   ],
   "notes": [
-   "193 competitors: low odds",
+   "priced in GBP: converted to USD, double-check",
+   "210 competitors: low odds",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -926,10 +1028,12 @@
   "title": "Create Written Content",
   "pay": 250.0,
   "pay_max": 750.0,
+  "currency": "USD",
+  "pay_hi_raw": 750.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/writing/Create-Written-Content",
   "deadline": null,
-  "competition": 59,
+  "competition": 60,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$250-$750 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -941,13 +1045,22 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need written document or content created for my project. Please deliver clear, well-written content that is properly structured, grammatically correct, and ready to use.",
-  "win_chance": 0.017,
-  "expected_value": 4.25,
+  "win_chance": 0.016,
+  "expected_value": 4.0,
   "tier": "MAYBE",
   "why_fail": [],
   "notes": [
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 2,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 40,
+   "reason": "Standard content writing task well-suited for AI assistance."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -955,10 +1068,12 @@
   "title": "AI-Generated E-commerce Promotional Video for QOSHA Brand",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/ai-video/Generated-commerce-Promotional-Video-for",
   "deadline": null,
-  "competition": 29,
+  "competition": 32,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$6-$16 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -970,13 +1085,14 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "AI-Generated E-commerce Promotional Video for QOSHA Brand\n\nWe are looking for an experienced AI video creator to produce a premium, realistic and engaging promotional video for our product,\n\n**Project Requirements:**\n- Create a professional AI-generated product advertisement.\n- Use the attached product images and creatives as visual references.\n- Showcase the product bottle, ingredients and key product features.\n- Include realistic lifestyle visuals, smooth transitions and cinematic product shots.\n- Add professional background music, text animations and voiceover.\n- Maintain consistent product branding, bottle design and label appearance.\n\n**Deliverables:**\n- 1 promotional video (30\u201345 seconds).\n- Vertical format (9:16) for Instagram Reels and Facebook Ads.\n- Full HD quality (1080 \u00d7 1920).",
-  "win_chance": 0.033,
-  "expected_value": 0.21,
+  "win_chance": 0.03,
+  "expected_value": 0.19,
   "tier": "REJECTED",
   "why_fail": [
    "pay $6 is under the $10 minimum"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -986,10 +1102,12 @@
   "title": "Luxury Everyday Abaya Design",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/embroidery/Luxury-Everyday-Abaya-Design",
   "deadline": null,
-  "competition": 25,
+  "competition": 26,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1001,13 +1119,14 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need an elegant luxury abaya design created for everyday luxury wear. The design should feature refined embroidery or embellishments focused on the front panel and neckline, balancing a premium look with practicality for regular use.\n\nPlease provide a polished abaya design concept that clearly shows the silhouette, fabric and color suggestions, and detailed placement of the embroidery or embellishments.",
-  "win_chance": 0.038,
-  "expected_value": 5.13,
+  "win_chance": 0.037,
+  "expected_value": 5.0,
   "tier": "REJECTED",
   "why_fail": [
    "not clearly a laptop + AI task"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1017,6 +1136,8 @@
   "title": "Anime Teto Limbus Character Illustration",
   "pay": 30.0,
   "pay_max": 250.0,
+  "currency": "USD",
+  "pay_hi_raw": 250.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/anime-manga-marketing-promotion/Anime-Teto-Limbus-Character-Illustration",
   "deadline": null,
@@ -1034,11 +1155,22 @@
   "description": "I need an anime-style digital illustration of Teto the UTAUloid wearing Thumb Sottocapo Meursault\u2019s attire from Limbus Company. She should be sitting casually, smoking a cigar, with The Winged Tigers blade (Lei Hengs weapon) placed beside her.\n\nPlease make the outfit, pose, cigar, and weapon clearly visible while keeping the final piece polished and faithful to the requested character crossover concept.\n\nNO AI ARTISTS OR UPSCALERS",
   "win_chance": 0.013,
   "expected_value": 0.39,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "tier": "REJECTED",
+  "why_fail": [
+   "AI check: scam - Client explicitly wrote NO AI ARTISTS OR UPSCALERS."
+  ],
   "notes": [
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 0,
+   "verdict": "scam",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 30,
+   "reason": "Client explicitly wrote NO AI ARTISTS OR UPSCALERS."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -1046,6 +1178,8 @@
   "title": "Design a Rapier Shuttleless Loom",
   "pay": 250.0,
   "pay_max": 750.0,
+  "currency": "USD",
+  "pay_hi_raw": 750.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/cad-solidworks/Design-Rapier-Shuttleless-Loom",
   "deadline": null,
@@ -1077,6 +1211,8 @@
   "title": "Restore Locked Snapchat Account Access",
   "pay": 750.0,
   "pay_max": 1500.0,
+  "currency": "USD",
+  "pay_hi_raw": 1500.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/account-management/Restore-Locked-Snapchat-Account-Access",
   "deadline": null,
@@ -1110,10 +1246,12 @@
   "title": "Build Rental Boyfriend Platform",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/web-development/Build-Rental-Boyfriend-Platform-40855990",
   "deadline": null,
-  "competition": 88,
+  "competition": 90,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1132,6 +1270,7 @@
    "not clearly a laptop + AI task"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1141,10 +1280,12 @@
   "title": "Collapsible Indoor Paddy Pot Design",
   "pay": 10.0,
   "pay_max": 30.0,
+  "currency": "USD",
+  "pay_hi_raw": 30.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/product-design/Collapsible-Indoor-Paddy-Pot-Design",
   "deadline": null,
-  "competition": 11,
+  "competition": 12,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$10-$30 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1156,8 +1297,8 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I'm looking for a creative and functional design for a collapsible paddy pot specifically for growing rice plants indoors, near a window. \n\nKey requirements include:\n- Must be easy to fold and store\n- Should be designed to prevent water leaks\n- Aesthetically pleasing and neat appearance is important\n\nIdeal skills and experience:\n- Experience in product design, especially for gardening or indoor plants\n- Knowledge of materials that are both durable and lightweight\n- A background in creating functional yet attractive home decor items",
-  "win_chance": 0.083,
-  "expected_value": 0.83,
+  "win_chance": 0.077,
+  "expected_value": 0.77,
   "tier": "REJECTED",
   "why_fail": [
    "not clearly a laptop + AI task"
@@ -1172,6 +1313,8 @@
   "title": "Pre-Employment Verification -- 2",
   "pay": 10.0,
   "pay_max": 50.0,
+  "currency": "USD",
+  "pay_hi_raw": 50.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/report-writing/Pre-Employment-Verification",
   "deadline": null,
@@ -1203,10 +1346,12 @@
   "title": "Community Website Takeover & Maintenance",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/web-development/Community-Website-Takeover-Maintenance",
   "deadline": null,
-  "competition": 63,
+  "competition": 65,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$6-$16 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1218,7 +1363,7 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "# Community Website Application \u2013 Takeover, Modifications & Ongoing Maintenance\n\n## 1. Project Overview\n\nWe are looking for an experienced web developer to take over an existing web application that is approximately 80% completed.\n\nThe application has been developed with assistance from Claude AI and is hosted on Vercel.\n\nWe are looking for a competent, hands-on developer who can understand the existing codebase, make modifications, complete outstanding features, fix bugs and provide ongoing technical support.\n\nThis is primarily an existing application takeover and maintenance assignment, rather than a complete website development project.\n\n## 2. Scope of Work\n\n**A. Understand and Audit Existing Application**\n\n- Review the existing source code and application architecture.\n- Understand how",
-  "win_chance": 0.016,
+  "win_chance": 0.015,
   "expected_value": 0.1,
   "tier": "REJECTED",
   "why_fail": [
@@ -1226,6 +1371,7 @@
    "scam keyword in listing text"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1235,6 +1381,8 @@
   "title": "Eye-Catching Logo Design -- 2",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/branding/Eye-Catching-Logo-Design-40855987",
   "deadline": null,
@@ -1257,6 +1405,7 @@
    "pay $6 is under the $10 minimum"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1266,6 +1415,8 @@
   "title": "Eye-Catching Logo Design",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/branding/Eye-Catching-Logo-Design",
   "deadline": null,
@@ -1288,6 +1439,7 @@
    "pay $6 is under the $10 minimum"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1297,10 +1449,12 @@
   "title": "React Component Refactoring Milestone",
   "pay": 250.0,
   "pay_max": 750.0,
+  "currency": "USD",
+  "pay_hi_raw": 750.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/react-js/React-Component-Refactoring-Milestone",
   "deadline": null,
-  "competition": 128,
+  "competition": 131,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$250-$750 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1319,7 +1473,7 @@
    "odds too low (~0.8% chance)"
   ],
   "notes": [
-   "128 competitors: low odds",
+   "131 competitors: low odds",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1327,12 +1481,14 @@
   "source": "Freelancer.com",
   "id": "40855974",
   "title": "React Refactoring Milestone",
-  "pay": 271.58,
-  "pay_max": 814.73,
+  "pay": 271.67,
+  "pay_max": 815.01,
+  "currency": "EUR",
+  "pay_hi_raw": 815.01075,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/react-js/React-Refactoring-Milestone",
   "deadline": null,
-  "competition": 140,
+  "competition": 141,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$272-$815 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1351,7 +1507,8 @@
    "odds too low (~0.7% chance)"
   ],
   "notes": [
-   "140 competitors: low odds",
+   "priced in EUR: converted to USD, double-check",
+   "141 competitors: low odds",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1361,10 +1518,12 @@
   "title": "Website Copy for Agency Growth",
   "pay": 50.0,
   "pay_max": 100.0,
+  "currency": "USD",
+  "pay_hi_raw": 100.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/digital-marketing/Website-Copy-for-Agency-Growth",
   "deadline": null,
-  "competition": 91,
+  "competition": 94,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$50-$100 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1382,7 +1541,16 @@
   "why_fail": [],
   "notes": [
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 5,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 150,
+   "reason": "Large scope covering 35+ pages of copy, but highly doable with AI writing tools."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -1390,10 +1558,12 @@
   "title": "Custom Hand Tool Design",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/mechanical-design/Custom-Hand-Tool-Design",
   "deadline": null,
-  "competition": 20,
+  "competition": 21,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$16-$135 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1405,14 +1575,15 @@
   "payout_style": "hired bidder",
   "nda": true,
   "description": "I need a specialized hand tool designed for gripping, tightening, or loosening a unique part with a custom shape. The tool must be made of metal and suitable for manual use.\n\nKey Requirements:\n- Tool should be ergonomic and durable\n- Must effectively handle a uniquely shaped component\n- Precision in design and functionality is crucial\n\nIdeal Skills and Experience:\n- Expertise in metalwork and tool design\n- Experience with custom-shaped gripping tools\n- Strong understanding of ergonomics and user comfort",
-  "win_chance": 0.048,
-  "expected_value": 0.78,
+  "win_chance": 0.045,
+  "expected_value": 0.73,
   "tier": "REJECTED",
   "why_fail": [
    "NDA/hidden project (can't verify)",
    "not clearly a laptop + AI task"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1422,6 +1593,8 @@
   "title": "Natural Product Listing Descriptions(Indian)",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/seo-writing/Natural-Product-Listing-Descriptions",
   "deadline": null,
@@ -1442,8 +1615,18 @@
   "tier": "MAYBE",
   "why_fail": [],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 6,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 30,
+   "reason": "E-commerce product descriptions for wellness products are straightforward to generate with AI."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -1451,10 +1634,12 @@
   "title": "IRCTC Tatkal Booking Software Like Gaddar, OceanPro Etc.",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/selenium/IRCTC-Tatkal-Booking-Software-Like",
   "deadline": null,
-  "competition": 39,
+  "competition": 41,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1466,11 +1651,14 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "# Project Title\n\n**Experienced Developer Required \u2013 Advanced IRCTC Tatkal Booking Assistance Software for Windows**\n\n## Project Overview\n\nI am looking for an experienced software developer or automation specialist to develop an advanced Windows-based IRCTC Tatkal booking assistance application.\n\nThe objective is to create a fast, reliable and user-friendly desktop application that reduces repetitive manual work during Tatkal ticket booking.\n\nThe software should support multiple user profiles, passenger data management, intelligent form autofill, real-time booking status monitoring and an optimized booking workflow.\n\nPerformance, accuracy, stability and ease of use are the highest priorities.\n\n## 1. Windows Desktop Application\n\n- Develop a professional Windows 10/11 desktop application.\n- M",
-  "win_chance": 0.025,
-  "expected_value": 3.38,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "win_chance": 0.024,
+  "expected_value": 3.24,
+  "tier": "REJECTED",
+  "why_fail": [
+   "scam keyword in listing text"
+  ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1480,6 +1668,8 @@
   "title": "3D Animation Partner for Children\u2019s Series",
   "pay": 250.0,
   "pay_max": 750.0,
+  "currency": "USD",
+  "pay_hi_raw": 750.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/rendering/Animation-Partner-for-Children-Series",
   "deadline": null,
@@ -1511,10 +1701,12 @@
   "title": "Brown Monocarton Box Dieline Design",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/adobe-illustrator/Brown-Monocarton-Box-Dieline-Design",
   "deadline": null,
-  "competition": 29,
+  "competition": 31,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$6-$16 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1526,13 +1718,14 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need a production-ready dieline for a brown monocarton box that will hold a single retail product. I will provide the reference design to be copied and adapted, along with inner box product measurements.\n\nThe final dieline must have accurate dimensions and be suitable to send directly to the box manufacturer for production. Please provide the completed files in CDR, AI, and PDF formats, with clear cut, fold, and bleed lines where required.",
-  "win_chance": 0.033,
-  "expected_value": 0.21,
+  "win_chance": 0.031,
+  "expected_value": 0.2,
   "tier": "REJECTED",
   "why_fail": [
    "pay $6 is under the $10 minimum"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1542,6 +1735,8 @@
   "title": "Edit Engaging Classic Car Shorts",
   "pay": 13.0,
   "pay_max": 25.99,
+  "currency": "GBP",
+  "pay_hi_raw": 25.99344,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/social-media-marketing/Edit-Engaging-Classic-Car-Shorts",
   "deadline": null,
@@ -1564,6 +1759,7 @@
    "needs physical/in-person/special-license work"
   ],
   "notes": [
+   "priced in GBP: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1573,10 +1769,12 @@
   "title": "AI Enabled Solutions for my Old ERP",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/ai-chatbot-development/Enabled-Solutions-for-Old-ERP",
   "deadline": null,
-  "competition": 79,
+  "competition": 81,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$16-$135 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1588,13 +1786,25 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I want to upgrade my existing PHP-based ERP software with an AI-powered chat feature. Users should be able to ask questions about business data in plain language through a chat box inside the ERP.\n\nThe initial focus should be on sales, customers, and invoices. The AI should understand relevant user questions and return accurate, clear answers based on the data available in the ERP, such as sales summaries, customer information, invoice status, and related reports.\n\nThe work should integrate cleanly with the existing PHP application while maintaining appropriate access control and data security. The completed feature should provide a usable in-ERP chat interface and reliably answer approved business-data questions from sales, customer, and invoice records.",
-  "win_chance": 0.013,
-  "expected_value": 0.21,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "win_chance": 0.012,
+  "expected_value": 0.19,
+  "tier": "REJECTED",
+  "why_fail": [
+   "AI check: scam - Pay is 16.2 INR (approx $0.20), far below the $10 minimum."
+  ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 6,
+   "verdict": "scam",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": false,
+   "minutes_to_finish": 120,
+   "reason": "Pay is 16.2 INR (approx $0.20), far below the $10 minimum."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -1602,10 +1812,12 @@
   "title": "Convert PDF Tables to Word",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/data-entry/Convert-PDF-Tables-Word",
   "deadline": null,
-  "competition": 39,
+  "competition": 40,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1617,13 +1829,23 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need a clear digital PDF with selectable text typed into a Word document. The document includes text and tables, and the Word file must match the original PDF layout exactly.\n\nPlease ensure all text is accurate and the tables are recreated faithfully in an editable Word format.",
-  "win_chance": 0.025,
-  "expected_value": 3.38,
+  "win_chance": 0.024,
+  "expected_value": 3.24,
   "tier": "MAYBE",
   "why_fail": [],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 5,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 30,
+   "reason": "PDF table extraction and formatting conversion is simple with OCR and AI."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -1631,10 +1853,12 @@
   "title": "Beauty Brand Talent / Content Manager",
   "pay": 250.0,
   "pay_max": 750.0,
+  "currency": "USD",
+  "pay_hi_raw": 750.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/social-media-management/Beauty-Brand-Talent-Content-Manager",
   "deadline": null,
-  "competition": 35,
+  "competition": 36,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$250-$750 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1646,13 +1870,24 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "We are looking for an organised, proactive and confident freelance Talent & Content Manager to support an upcoming beauty brand, help build its online presence and grow its social media platforms.\n\nThe ideal candidate should have:\n\n- Experience in social media management, content planning, beauty, influencer marketing or creator/KOL management.\n- A strong understanding of Instagram and TikTok, including content strategies, audience growth and engagement.\n- Excellent organisational and communication skills, with the ability to manage content schedules, filming arrangements, briefs, approvals and deadlines.\n- Fluent English communication. French is a strong advantage.\n- The confidence to provide constructive feedback, maintain content quality and keep projects on track.\n- Familiarity with to",
-  "win_chance": 0.028,
-  "expected_value": 7.0,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "win_chance": 0.027,
+  "expected_value": 6.75,
+  "tier": "REJECTED",
+  "why_fail": [
+   "AI check: payment not clearly on delivery"
+  ],
   "notes": [
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 3,
+   "verdict": "risky",
+   "laptop_ai_doable": false,
+   "pays_on_delivery": false,
+   "pay_looks_real": true,
+   "minutes_to_finish": 0,
+   "reason": "Ongoing talent manager role requiring human coordination, not a quick fixed task."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -1660,10 +1895,12 @@
   "title": "Boost Android App Google Visibility",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/android-app-development/Boost-Android-App-Google-Visibility",
   "deadline": null,
-  "competition": 54,
+  "competition": 56,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$16-$135 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1677,11 +1914,23 @@
   "description": "I need to improve my Android app\u2019s visibility in Google search results, with a focus on searches related to the app\u2019s main service or topic.\n\nPlease review the current app presence and recommend and implement an effective SEO strategy to help it rank more prominently in relevant Google searches. The work should include practical, measurable improvements that support stronger organic visibility and discoverability for the app.",
   "win_chance": 0.018,
   "expected_value": 0.29,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "tier": "REJECTED",
+  "why_fail": [
+   "AI check: scam - Pay is 16.2 INR (approx $0.20), far below the $10 minimum."
+  ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 4,
+   "verdict": "scam",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": false,
+   "minutes_to_finish": 60,
+   "reason": "Pay is 16.2 INR (approx $0.20), far below the $10 minimum."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -1689,6 +1938,8 @@
   "title": "Daily Fast-Paced Instagram Reels",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/av-editing/Daily-Fast-Paced-Instagram-Reels",
   "deadline": null,
@@ -1706,11 +1957,23 @@
   "description": "I need daily editing support for 2\u20133 Instagram Reels, primarily talking-to-camera content. The edits should be fast-paced and engaging, using trendy effects and transitions to keep viewers watching.\n\nMost Reels should include quick cuts, zooms, and visual transitions. I will provide the raw footage, and I need polished, upload-ready vertical Reels with a mix of basic, intermediate, and advanced editing styles depending on the content.",
   "win_chance": 0.038,
   "expected_value": 5.13,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "tier": "REJECTED",
+  "why_fail": [
+   "AI check: payment not clearly on delivery"
+  ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 4,
+   "verdict": "risky",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": false,
+   "pay_looks_real": true,
+   "minutes_to_finish": 120,
+   "reason": "Ongoing daily editing commitment rather than a single quick-delivery fixed-price project."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -1718,10 +1981,12 @@
   "title": "Simple Shop Showcase Website",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/php/Simple-Shop-Showcase-Website",
   "deadline": null,
-  "competition": 189,
+  "competition": 191,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1740,7 +2005,8 @@
    "odds too low (~0.5% chance)"
   ],
   "notes": [
-   "189 competitors: low odds",
+   "priced in INR: converted to USD, double-check",
+   "191 competitors: low odds",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1750,10 +2016,12 @@
   "title": "Email-Linked Verification Badge System",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/web-development/Email-Linked-Verification-Badge-System",
   "deadline": null,
-  "competition": 41,
+  "competition": 42,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$6-$16 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1765,13 +2033,14 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need an email-linked verification system for a social media-style platform, including white and blue verification ticks.\n\nUsers should be able to verify their email address to receive a white tick as a regular verified user. The platform should also support a blue tick for notable users, with an appropriate process for assigning this higher-level badge.\n\nThe solution should securely link verification status to each user account and display the correct badge clearly across relevant profile and user-facing areas.\n\nClient has wikidata page also needs Wikipedia \n\nIf possible then only msg me.",
-  "win_chance": 0.024,
-  "expected_value": 0.16,
+  "win_chance": 0.023,
+  "expected_value": 0.15,
   "tier": "REJECTED",
   "why_fail": [
    "pay $6 is under the $10 minimum"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1781,10 +2050,12 @@
   "title": "Build Brand Awareness on Social Media",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/digital-marketing/Build-Brand-Awareness-Social-Media",
   "deadline": null,
-  "competition": 30,
+  "competition": 31,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1796,13 +2067,23 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need a digital marketing strategy focused on building brand awareness through social media.\n\nThe work should include a clear approach to improving our brand presence, reaching the right audience, and creating engaging social media content that supports consistent visibility. Please outline the recommended strategy, content direction, posting approach, and ways to measure brand-awareness results.",
-  "win_chance": 0.032,
-  "expected_value": 4.32,
+  "win_chance": 0.031,
+  "expected_value": 4.19,
   "tier": "MAYBE",
   "why_fail": [],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 1,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 60,
+   "reason": "Social media strategy and content outline can be quickly drafted with AI."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -1810,6 +2091,8 @@
   "title": "Delhi Product Reels for Western Wear",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/photography/Delhi-Product-Reels-for-Western",
   "deadline": null,
@@ -1832,6 +2115,7 @@
    "needs physical/in-person/special-license work"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1841,6 +2125,8 @@
   "title": "Modern Full-Home Interior Design",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/home-design/Modern-Full-Home-Interior-Design",
   "deadline": null,
@@ -1863,6 +2149,7 @@
    "needs physical/in-person/special-license work"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1872,10 +2159,12 @@
   "title": "Android Cyber Security Monitoring App",
   "pay": 810.07,
   "pay_max": 1620.15,
+  "currency": "INR",
+  "pay_hi_raw": 1620.1499999999999,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/android-app-development/Android-Cyber-Security-Monitoring-App",
   "deadline": null,
-  "competition": 96,
+  "competition": 97,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$810-$1620 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1891,9 +2180,11 @@
   "expected_value": 8.1,
   "tier": "REJECTED",
   "why_fail": [
+   "non-USD price converts to a suspiciously big amount (likely typo)",
    "not clearly a laptop + AI task"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1903,10 +2194,12 @@
   "title": "Modern PDF Product Catalogue Design",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-PDF-Product-Catalogue-Design-40855917",
   "deadline": null,
-  "competition": 45,
+  "competition": 46,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$16-$135 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1918,13 +2211,14 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need a professional to create a clean and modern product catalogue in printable PDF format. \n\nRequirements:\n- Format: Printable PDF catalogue\n- Product Information: Each product should include a high-quality photo, detailed description, and key details (dimensions, materials, etc.)\n- Visual Style: Must be clean and modern, reflecting our brand identity\n\nIdeal Skills and Experience:\n- Proven experience in designing product catalogues\n- Strong graphic design skills\n- Proficiency in design software (Adobe InDesign, Illustrator, etc.)\n- Attention to detail and ability to follow brand guidelines",
-  "win_chance": 0.022,
-  "expected_value": 0.36,
+  "win_chance": 0.021,
+  "expected_value": 0.34,
   "tier": "REJECTED",
   "why_fail": [
    "not clearly a laptop + AI task"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1934,10 +2228,12 @@
   "title": "Build GITEX Exhibitor Contact List",
   "pay": 30.0,
   "pay_max": 250.0,
+  "currency": "USD",
+  "pay_hi_raw": 250.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/data-management/Build-GITEX-Exhibitor-Contact-List",
   "deadline": null,
-  "competition": 104,
+  "competition": 105,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$30-$250 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -1949,14 +2245,14 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need a complete Excel spreadsheet of contacts for all exhibitors listed on https://exhibitors.gitex.com/gitex-global-2026/Exhibitor.\n\nFor each exhibitor, identify relevant sales, management, and procurement contacts, including their full name, job title, direct email address, and direct phone number where publicly available.\n\nPlease research contacts through public professional profiles and company websites when direct details are not listed on the exhibitor page. Organize the final Excel file clearly by company, with source links or references for verification.\n\nObtain contact information for sales, purchasing, and managers from LinkedIn or other tools based on the company name, including email addresses, phone numbers, or WhatsApp numbers.",
-  "win_chance": 0.01,
-  "expected_value": 0.3,
+  "win_chance": 0.009,
+  "expected_value": 0.27,
   "tier": "REJECTED",
   "why_fail": [
    "scam keyword in listing text"
   ],
   "notes": [
-   "104 competitors: low odds",
+   "105 competitors: low odds",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -1966,6 +2262,8 @@
   "title": "Boost KDP Sales With Amazon Ads",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/amazon-ads/Boost-KDP-Sales-With-Amazon",
   "deadline": null,
@@ -1983,11 +2281,23 @@
   "description": "I need help increasing sales for my Amazon KDP book through Amazon Ads. The focus is on setting up and optimizing automatic ads that Amazon targets for me.\n\nPlease create a campaign strategy, configure the automatic campaign correctly, and optimize it based on performance to improve visibility and book sales. I expect clear targeting, appropriate bid and budget recommendations, and ongoing adjustments where needed.",
   "win_chance": 0.056,
   "expected_value": 0.91,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "tier": "REJECTED",
+  "why_fail": [
+   "AI check: payment not clearly on delivery"
+  ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 2,
+   "verdict": "risky",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": false,
+   "pay_looks_real": true,
+   "minutes_to_finish": 90,
+   "reason": "Requires ongoing campaign monitoring and adjustments rather than a clear single delivery."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -1995,6 +2305,8 @@
   "title": "Pre Employment Vetting, Auvergne-Rh\u00f4ne-Alpes France",
   "pay": 10.0,
   "pay_max": 120.0,
+  "currency": "USD",
+  "pay_hi_raw": 120.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/background-research/Pre-Employment-Vetting-Auvergne-Alpes",
   "deadline": null,
@@ -2026,6 +2338,8 @@
   "title": "Investigative Crime Documentary Video Editing",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/sound-design/Investigative-Crime-Documentary-Video",
   "deadline": null,
@@ -2048,6 +2362,7 @@
    "pay $6 is under the $10 minimum"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2055,12 +2370,14 @@
   "source": "Freelancer.com",
   "id": "40855901",
   "title": "Bold Electrical Shirt Design",
-  "pay": 19.73,
-  "pay_max": 164.41,
+  "pay": 19.74,
+  "pay_max": 164.49,
+  "currency": "AUD",
+  "pay_hi_raw": 164.48874999999998,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/print-design/Bold-Electrical-Shirt-Design",
   "deadline": null,
-  "competition": 128,
+  "competition": 130,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$20-$164 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -2079,7 +2396,8 @@
    "needs physical/in-person/special-license work"
   ],
   "notes": [
-   "128 competitors: low odds",
+   "priced in AUD: converted to USD, double-check",
+   "130 competitors: low odds",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2089,10 +2407,12 @@
   "title": "Diagnose Google AI Overview Citations",
   "pay": 250.0,
   "pay_max": 750.0,
+  "currency": "USD",
+  "pay_hi_raw": 750.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/content-strategy/Diagnose-Google-Overview-Citations",
   "deadline": null,
-  "competition": 59,
+  "competition": 60,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$250-$750 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -2104,13 +2424,22 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need to understand why Google AI Overviews rarely cite Calilio\u2019s content, even though many of our pages rank in Google\u2019s top 3 organic results and are regularly cited by ChatGPT, Claude, Perplexity, and other AI assistants.\n\nThe main outcome I need is a clear, evidence-based diagnosis of the specific reasons Google AI Overviews skip our content. Please start by investigating blog posts that already rank in Google\u2019s top 3 results, then compare them against both competitor pages and third-party sites that Google AI Overviews cite instead.\n\nI expect a practical analysis of the differences that may affect AI Overview citations, such as content structure, entity signals, topical coverage, source formatting, schema, internal linking, freshness, authority signals, technical SEO, and any Google-",
-  "win_chance": 0.017,
-  "expected_value": 4.25,
+  "win_chance": 0.016,
+  "expected_value": 4.0,
   "tier": "MAYBE",
   "why_fail": [],
   "notes": [
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 3,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 90,
+   "reason": "SEO audit and AI citation analysis manageable using web search and AI tools."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -2118,6 +2447,8 @@
   "title": "Men\u2019s Gymwear Tech Pack Design",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/fashion-design/Men-Gymwear-Tech-Pack-Design",
   "deadline": null,
@@ -2140,6 +2471,7 @@
    "needs physical/in-person/special-license work"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2149,6 +2481,8 @@
   "title": "Cartoon YouTube Stories Animation",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/2d-animation/Cartoon-YouTube-Stories-Animation",
   "deadline": null,
@@ -2172,6 +2506,7 @@
    "not clearly a laptop + AI task"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2181,6 +2516,8 @@
   "title": "True-Crime Documentary Video Editing",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/av-editing/True-Crime-Documentary-Video-Editing",
   "deadline": null,
@@ -2198,11 +2535,21 @@
   "description": "I need a true-crime story edited with narration and suspense. I will provide the voice over, video recording, and script.\n\nPlease shape the footage into a compelling documentary-style video with strong pacing and a suspenseful narrative flow. The edit should include maps, photos, and case-file style visuals where appropriate to support the story and highlight important details.\n\nThe final video should be polished, engaging, and ready for publishing, with clean transitions, well-synced narration, and visuals that strengthen the crime-story atmosphere.",
   "win_chance": 0.077,
   "expected_value": 1.25,
-  "tier": "MAYBE",
+  "tier": "VERIFIED",
   "why_fail": [],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 1,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 180,
+   "reason": "Documentary video editing takes time, but standard fixed-price job using video editing tools."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -2210,6 +2557,8 @@
   "title": "Clean Professional Instagram Reel Edit",
   "pay": 1620.15,
   "pay_max": 2700.25,
+  "currency": "INR",
+  "pay_hi_raw": 2700.25,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/social-media-marketing/Clean-Professional-Instagram-Reel-Edit",
   "deadline": null,
@@ -2227,9 +2576,12 @@
   "description": "I need a social media short video edited for Instagram Reels with a clean, professional style. The final reel should be polished, engaging, and formatted appropriately for Instagram, with smooth pacing and a refined overall look.",
   "win_chance": 0.038,
   "expected_value": 61.57,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "tier": "REJECTED",
+  "why_fail": [
+   "non-USD price converts to a suspiciously big amount (likely typo)"
+  ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2239,6 +2591,8 @@
   "title": "Gmail and Calendar Assistant",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/administrative-support/Gmail-Calendar-Assistant",
   "deadline": null,
@@ -2262,6 +2616,7 @@
    "not clearly a laptop + AI task"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2271,10 +2626,12 @@
   "title": "Autonomous AI Sales Agent Platform",
   "pay": 250.0,
   "pay_max": 750.0,
+  "currency": "USD",
+  "pay_hi_raw": 750.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/ai-automation/Autonomous-Sales-Agent-Platform",
   "deadline": null,
-  "competition": 122,
+  "competition": 123,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$250-$750 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -2293,7 +2650,7 @@
    "scam keyword in listing text"
   ],
   "notes": [
-   "122 competitors: low odds",
+   "123 competitors: low odds",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2303,6 +2660,8 @@
   "title": "Create Claude YouTube Editing Course",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/youtube/Create-Claude-YouTube-Editing-Course",
   "deadline": null,
@@ -2320,22 +2679,35 @@
   "description": "I need an online course that teaches myself how to use Claude to improve the editing and flow of long YouTube videos.\n\nThe course should be easy to follow for people who are new to both Claude and YouTube. It should explain practical ways to use Claude throughout the editing process, helping students structure footage, refine pacing, improve transitions, identify weak sections, and create a smoother viewing experience for long-form videos.also automation for Instagram and YouTube.\n\nPlease provide a clear course structure with lesson content, examples, and practical exercises that students can apply to their own YouTube videos.",
   "win_chance": 0.053,
   "expected_value": 7.16,
-  "tier": "MAYBE",
+  "tier": "VERIFIED",
   "why_fail": [],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 2,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 180,
+   "reason": "Course creation on Claude for video editing, easily generated using AI tools."
+  },
+  "proposal": "Hi there, I can create a clear, beginner-friendly course that teaches you how to use Claude to structure long YouTube footage, improve pacing, and set up automations for Instagram and YouTube. You can check out an example of my instructional material here: [LINK TO MY SAMPLE]. I can deliver the complete course structure and lessons within 5 days. What is your current comfort level with using AI tools? I am ready to start once a milestone for the full amount is funded."
  },
  {
   "source": "Freelancer.com",
   "id": "40855866",
   "title": "Job Posting Website Development",
-  "pay": 23.2,
-  "pay_max": 193.36,
+  "pay": 23.21,
+  "pay_max": 193.39,
+  "currency": "SGD",
+  "pay_hi_raw": 193.38549999999998,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/web-development/Job-Posting-Website-Development",
   "deadline": null,
-  "competition": 146,
+  "competition": 149,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$23-$193 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -2354,36 +2726,8 @@
    "odds too low (~0.7% chance)"
   ],
   "notes": [
-   "146 competitors: low odds",
-   "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
- },
- {
-  "source": "Freelancer.com",
-  "id": "40855868",
-  "title": "Convert Text PDFs to Word",
-  "pay": 135.01,
-  "pay_max": 405.04,
-  "kind": "freelance gig",
-  "url": "https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-40855868",
-  "deadline": null,
-  "competition": 28,
-  "sponsor": null,
-  "sponsor_verified": false,
-  "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
-  "paid_upfront": false,
-  "platform_terms": true,
-  "human_only": true,
-  "winners_announced": false,
-  "fixed_pay": true,
-  "payout_style": "hired bidder",
-  "nda": false,
-  "description": "I need mostly text-based PDF documents converted into clean, editable Microsoft Word files. The priority is accurate text extraction and easy editing rather than closely matching the original layout.\n\nPlease convert the text only, with no additional spelling checks, error correction, or page-by-page comparison required.",
-  "win_chance": 0.034,
-  "expected_value": 4.59,
-  "tier": "MAYBE",
-  "why_fail": [],
-  "notes": [
+   "priced in SGD: converted to USD, double-check",
+   "149 competitors: low odds",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2393,6 +2737,8 @@
   "title": "Enroll Beginners in Python Classes",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/digital-marketing/Enroll-Beginners-Python-Classes",
   "deadline": null,
@@ -2415,6 +2761,7 @@
    "pay $6 is under the $10 minimum"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2424,6 +2771,8 @@
   "title": "CCTV Pole Enclosure CAD Package",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/cad-solidworks/CCTV-Pole-Enclosure-CAD-Package",
   "deadline": null,
@@ -2446,6 +2795,7 @@
    "needs physical/in-person/special-license work"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2455,6 +2805,8 @@
   "title": "Grow Medical Billing Client Base",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/lead-generation/Grow-Medical-Billing-Client-Base",
   "deadline": null,
@@ -2478,6 +2830,7 @@
    "scam keyword in listing text"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2487,6 +2840,8 @@
   "title": "Multicolour 3D Printable Toy Design Pilot",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/3d-file-Scaling-slicing-print-preparation/Multicolour-Printable-Toy-Design-Pilot",
   "deadline": null,
@@ -2509,6 +2864,7 @@
    "needs physical/in-person/special-license work"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2518,6 +2874,8 @@
   "title": "Native Greek Voice Recording Task 6",
   "pay": 30.0,
   "pay_max": 250.0,
+  "currency": "USD",
+  "pay_hi_raw": 250.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/voice-acting/Native-Greek-Voice-Recording-Task-40855039",
   "deadline": null,
@@ -2549,6 +2907,8 @@
   "title": "Part-Time Personal Assistant Needed",
   "pay": 30.0,
   "pay_max": 250.0,
+  "currency": "USD",
+  "pay_hi_raw": 250.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/administrative-support/Part-Time-Personal-Assistant-Needed-40855852",
   "deadline": null,
@@ -2580,6 +2940,8 @@
   "title": "Petrol Pump Site Layout Plan",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/building-designer/Petrol-Pump-Site-Layout-Plan",
   "deadline": null,
@@ -2602,6 +2964,7 @@
    "needs physical/in-person/special-license work"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2611,6 +2974,8 @@
   "title": "Native Speakers Required for Audio Recording Project \u2013 6 European Languages",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/voice-acting/Native-Speakers-Required-for-Audio",
   "deadline": null,
@@ -2634,6 +2999,7 @@
    "needs physical/in-person/special-license work"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2643,6 +3009,8 @@
   "title": "High-Commission 35% Revenue Share: B2B SaaS Sales Partner (India Gyms & Studios)",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/saas/High-Commission-Revenue-Share-SaaS",
   "deadline": null,
@@ -2665,6 +3033,7 @@
    "scam keyword in listing text"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2674,6 +3043,8 @@
   "title": "Dealership Incentive Automation System -- 2",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/data-analysis/Dealership-Incentive-Automation-System",
   "deadline": null,
@@ -2696,6 +3067,7 @@
    "pay $6 is under the $10 minimum"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2705,10 +3077,12 @@
   "title": "Convert Scanned PDF to Word",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40855845",
   "deadline": null,
-  "competition": 25,
+  "competition": 26,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -2720,13 +3094,23 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need a scanned, image-based PDF converted into an editable Microsoft Word document. The content is in English, and the priority is accurate text transcription with simple, clean formatting rather than an exact recreation of the original layout.\n\nPlease ensure the final Word file is fully editable and carefully proofread against the scanned pages for accuracy.",
-  "win_chance": 0.038,
-  "expected_value": 5.13,
+  "win_chance": 0.037,
+  "expected_value": 5.0,
   "tier": "MAYBE",
   "why_fail": [],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 6,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 30,
+   "reason": "Scanned image OCR transcription into Microsoft Word using AI tools."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -2734,6 +3118,8 @@
   "title": "Chartered Accountant-India Company Registration Support",
   "pay": 10.8,
   "pay_max": 324.03,
+  "currency": "INR",
+  "pay_hi_raw": 324.03,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/tax-compliance/Chartered-Accountant-India-Company",
   "deadline": null,
@@ -2756,6 +3142,7 @@
    "not clearly a laptop + AI task"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2765,6 +3152,8 @@
   "title": "Edit 29 Debate Reels",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/social-media-marketing/Edit-Debate-Reels",
   "deadline": null,
@@ -2787,6 +3176,7 @@
    "needs physical/in-person/special-license work"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2796,6 +3186,8 @@
   "title": "Customer Support-part time job",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/customer-service/Customer-Support-40854391",
   "deadline": null,
@@ -2813,11 +3205,23 @@
   "description": "We need online support staff to manage social media messages and answer questions promptly and professionally.\nwe need you: live in or nearby Deli, High school diploma or above, highly cooperative\nWork content: most work is remote, but at least attend 2-3 offline meeting in Deli per month. we will offer travel expense~ basic salary 8000-10000~",
   "win_chance": 0.022,
   "expected_value": 0.36,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "tier": "REJECTED",
+  "why_fail": [
+   "AI check: scam - Requires offline meetings in Delhi and pay is extremely low."
+  ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 1,
+   "verdict": "scam",
+   "laptop_ai_doable": false,
+   "pays_on_delivery": false,
+   "pay_looks_real": false,
+   "minutes_to_finish": 120,
+   "reason": "Requires offline meetings in Delhi and pay is extremely low."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -2825,10 +3229,12 @@
   "title": "Grow US Dropshipping Clients",
   "pay": 6.48,
   "pay_max": 16.2,
+  "currency": "INR",
+  "pay_hi_raw": 16.2015,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/business-development/Grow-Dropshipping-Clients",
   "deadline": null,
-  "competition": 8,
+  "competition": 9,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$6-$16 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -2840,14 +3246,15 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need to grow my dropshipping and e-commerce support service among existing online sellers in the US who want help scaling their stores.\n\nThe focus is on business development through cold outreach and social media content. I want to promote my order handling, customer support, and returns management services in a clear, credible way that generates qualified leads and client conversations.\n\nPlease create and execute a practical outreach and content approach, including targeted cold messaging and social media content that speaks directly to established e-commerce sellers. The work should help position my service as a reliable partner for reducing the operational workload of managing orders, customer inquiries, and returns.",
-  "win_chance": 0.111,
-  "expected_value": 0.72,
+  "win_chance": 0.1,
+  "expected_value": 0.65,
   "tier": "REJECTED",
   "why_fail": [
    "pay $6 is under the $10 minimum",
    "scam keyword in listing text"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2857,10 +3264,12 @@
   "title": "Cartoon Game Art and UI Design",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/graphic-design/Cartoon-Game-Art-Design",
   "deadline": null,
-  "competition": 32,
+  "competition": 33,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$135-$405 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -2872,13 +3281,14 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "I need a complete set of 2D game art and interface assets in a cartoon and colorful visual style.\n\nThe work should include:\n- Characters and environments\n- Menus, buttons, and icons\n- Game items, weapons, and effects\n\nAll assets should feel visually consistent, game-ready, and easy for players to understand. Please create polished 2D artwork and UI/UX designs that work together as one cohesive game experience.",
-  "win_chance": 0.03,
-  "expected_value": 4.05,
+  "win_chance": 0.029,
+  "expected_value": 3.92,
   "tier": "REJECTED",
   "why_fail": [
    "not clearly a laptop + AI task"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2888,6 +3298,8 @@
   "title": "Part-Time Social Media Support",
   "pay": 30.0,
   "pay_max": 250.0,
+  "currency": "USD",
+  "pay_hi_raw": 250.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/social-media-management/Part-Time-Social-Media-Support-40855833",
   "deadline": null,
@@ -2905,11 +3317,22 @@
   "description": "I need ongoing part-time support with marketing and social media across Instagram and Facebook, LinkedIn and X (Twitter).\n\nThe work will include creating engaging posts, images, and captions that fit our brand, as well as managing and replying to messages and comments professionally and promptly. Please be comfortable adapting content and communication style for each platform while helping maintain an active, consistent social media presence.",
   "win_chance": 0.012,
   "expected_value": 0.36,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "tier": "REJECTED",
+  "why_fail": [
+   "AI check: scam - Ongoing part-time support, not a fixed-price quick delivery job."
+  ],
   "notes": [
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 2,
+   "verdict": "scam",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": false,
+   "pay_looks_real": true,
+   "minutes_to_finish": 60,
+   "reason": "Ongoing part-time support, not a fixed-price quick delivery job."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -2917,6 +3340,8 @@
   "title": "Multicolour FDM Toy Design Specialist",
   "pay": 16.2,
   "pay_max": 135.01,
+  "currency": "INR",
+  "pay_hi_raw": 135.0125,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/3d-design/Multicolour-FDM-Toy-Design-Specialist",
   "deadline": null,
@@ -2939,6 +3364,7 @@
    "needs physical/in-person/special-license work"
   ],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -2948,6 +3374,8 @@
   "title": "Political Research Paper on Immigration",
   "pay": 250.0,
   "pay_max": 750.0,
+  "currency": "USD",
+  "pay_hi_raw": 750.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/political-science/Political-Research-Paper-Immigration",
   "deadline": null,
@@ -2965,8 +3393,10 @@
   "description": "I need a comprehensive research paper on immigrants and their impact on politics. The paper should be well-structured, thoroughly researched, and articulate key arguments and insights on the topic.\n\nRequirements:\n- In-depth knowledge of political dynamics related to immigration\n- Strong research and academic writing skills\n- Ability to analyze and synthesize complex information\n\nThe ideal candidate will have a background in political science or a related field and experience in writing research papers.",
   "win_chance": 0.019,
   "expected_value": 4.75,
-  "tier": "MAYBE",
-  "why_fail": [],
+  "tier": "REJECTED",
+  "why_fail": [
+   "scam keyword in listing text"
+  ],
   "notes": [
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
@@ -2977,6 +3407,8 @@
   "title": "Awkward Family Photo Editor",
   "pay": 30.0,
   "pay_max": 250.0,
+  "currency": "USD",
+  "pay_hi_raw": 250.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/creative-design/Awkward-Family-Photo-Editor",
   "deadline": null,
@@ -3009,6 +3441,8 @@
   "title": "Automated Finance MIS Dashboard",
   "pay": 135.01,
   "pay_max": 405.04,
+  "currency": "INR",
+  "pay_hi_raw": 405.03749999999997,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/accounting/Automated-Finance-MIS-Dashboard",
   "deadline": null,
@@ -3029,8 +3463,18 @@
   "tier": "MAYBE",
   "why_fail": [],
   "notes": [
+   "priced in INR: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
+  ],
+  "ai": {
+   "i": 6,
+   "verdict": "ok",
+   "laptop_ai_doable": true,
+   "pays_on_delivery": true,
+   "pay_looks_real": true,
+   "minutes_to_finish": 90,
+   "reason": "Excel financial dashboard with automated formulas can be built efficiently with AI."
+  }
  },
  {
   "source": "Freelancer.com",
@@ -3038,6 +3482,8 @@
   "title": "1/14 Convenience Store STL Set",
   "pay": 30.0,
   "pay_max": 250.0,
+  "currency": "USD",
+  "pay_hi_raw": 250.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/3d-printing/Convenience-Store-STL-Set",
   "deadline": null,
@@ -3068,7 +3514,9 @@
   "id": "40855810",
   "title": "Australian Website Review Posting",
   "pay": 6.58,
-  "pay_max": 19.73,
+  "pay_max": 19.74,
+  "currency": "AUD",
+  "pay_hi_raw": 19.73865,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/data-entry/Australian-Website-Review-Posting",
   "deadline": null,
@@ -3091,6 +3539,7 @@
    "pay $7 is under the $10 minimum"
   ],
   "notes": [
+   "priced in AUD: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  },
@@ -3100,6 +3549,8 @@
   "title": "Urgent Enterprise Partnership Deal Closing",
   "pay": 5000.0,
   "pay_max": 10000.0,
+  "currency": "USD",
+  "pay_hi_raw": 10000.0,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/sales/Urgent-Enterprise-Partnership-Deal",
   "deadline": null,
@@ -3119,6 +3570,7 @@
   "expected_value": 1665.0,
   "tier": "REJECTED",
   "why_fail": [
+   "pay over $2,000 for a quick gig: likely typo or too big",
    "not clearly a laptop + AI task",
    "scam keyword in listing text"
   ],
@@ -3131,11 +3583,13 @@
   "id": "40855793",
   "title": "Quick Sportsbook UX/UI Review - 08/12/2026 00:23 EST",
   "pay": 25.99,
-  "pay_max": 324.9,
+  "pay_max": 324.92,
+  "currency": "GBP",
+  "pay_hi_raw": 324.918,
   "kind": "freelance gig",
   "url": "https://www.freelancer.com/projects/customer-experience/Quick-Sportsbook-Review-EST",
   "deadline": null,
-  "competition": 47,
+  "competition": 48,
   "sponsor": null,
   "sponsor_verified": false,
   "pay_note": "budget ~$26-$325 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -3147,108 +3601,15 @@
   "payout_style": "hired bidder",
   "nda": false,
   "description": "Affiliate marketing company seeks a detail-oriented freelancer to conduct a concise review of an online sportsbook or gaming site to create help guides for our users. The ideal candidate will provide simple feedback on user experience throughout from the registration to betting process. \n\nYour insights will help guide our understanding of the current market and improve information to our users. Experience with betting is not required. Bettors who are on a \"self excluded\" list are not eligible to participate.\n\nSpecific instructions will be provided. Total work should not take any more than a couple hours.",
-  "win_chance": 0.021,
-  "expected_value": 0.55,
+  "win_chance": 0.02,
+  "expected_value": 0.52,
   "tier": "REJECTED",
   "why_fail": [
    "not clearly a laptop + AI task",
    "scam keyword in listing text"
   ],
   "notes": [
-   "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
- },
- {
-  "source": "Freelancer.com",
-  "id": "40855790",
-  "title": "Stamped Plans for Single-Family Home",
-  "pay": 3000.0,
-  "pay_max": 5000.0,
-  "kind": "freelance gig",
-  "url": "https://www.freelancer.com/projects/compliance/Stamped-Plans-for-Single-Family",
-  "deadline": null,
-  "competition": 26,
-  "sponsor": null,
-  "sponsor_verified": false,
-  "pay_note": "budget ~$3000-$5000 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
-  "paid_upfront": false,
-  "platform_terms": true,
-  "human_only": true,
-  "winners_announced": false,
-  "fixed_pay": true,
-  "payout_style": "hired bidder",
-  "nda": false,
-  "description": "I need a structural engineer to review and stamp my completed home drawings. \n\nRequirements:\n- Review and stamp existing construction drawings\n- Ensure compliance with local building codes and regulations\n- Provide a sealed structural engineering stamp\n\nIdeal Skills and Experience:\n- Licensed structural engineer\n- Experience with single-family home projects\n- Knowledge of local building codes and regulations\n- Attention to detail and accuracy\n\nPlease submit your relevant experience and credentials.",
-  "win_chance": 0.037,
-  "expected_value": 111.0,
-  "tier": "REJECTED",
-  "why_fail": [
-   "needs physical/in-person/special-license work"
-  ],
-  "notes": [
-   "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
- },
- {
-  "source": "Freelancer.com",
-  "id": "40855783",
-  "title": "Improve My Online Reputation",
-  "pay": 30.0,
-  "pay_max": 250.0,
-  "kind": "freelance gig",
-  "url": "https://www.freelancer.com/projects/analytics/Improve-Online-Reputation",
-  "deadline": null,
-  "competition": 77,
-  "sponsor": null,
-  "sponsor_verified": false,
-  "pay_note": "budget ~$30-$250 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
-  "paid_upfront": false,
-  "platform_terms": true,
-  "human_only": true,
-  "winners_announced": false,
-  "fixed_pay": true,
-  "payout_style": "hired bidder",
-  "nda": false,
-  "description": "I need ongoing personal review management support focused on tracking and improving my online reputation across platforms, with Google Business Profile as the primary platform to monitor.\n\nThe work should include reviewing my current reputation, monitoring new feedback, identifying trends or issues that may affect my public image, and recommending practical actions to strengthen my online presence over time.\n\nPlease include a detailed project proposal explaining your approach, the tools or reporting process you would use, and how you would measure progress.",
-  "win_chance": 0.013,
-  "expected_value": 0.39,
-  "tier": "REJECTED",
-  "why_fail": [
-   "not clearly a laptop + AI task"
-  ],
-  "notes": [
-   "Freelancer: never move chat/payment off-platform; pay only via milestone"
-  ]
- },
- {
-  "source": "Freelancer.com",
-  "id": "40855765",
-  "title": "LootHero - Multiplayer Mobile App Development",
-  "pay": 1250.0,
-  "pay_max": 2500.0,
-  "kind": "freelance gig",
-  "url": "https://www.freelancer.com/projects/android/LootHero-Multiplayer-Mobile-App",
-  "deadline": null,
-  "competition": 183,
-  "sponsor": null,
-  "sponsor_verified": false,
-  "pay_note": "budget ~$1250-$2500 USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
-  "paid_upfront": false,
-  "platform_terms": true,
-  "human_only": true,
-  "winners_announced": false,
-  "fixed_pay": true,
-  "payout_style": "hired bidder",
-  "nda": false,
-  "description": "Join me in developing LootHero, an original and unique multiplayer mobile game with immense potential to top global download lists. The game features players competing in dynamic loot-collection gameplay, with a focus on social interaction. Key elements include:\n\n- Diverse Loot System: A hierarchy of loot from basic to rare/exotic, including Coins, Gems, Fruits, Vegetables, Card Shapes (Heart, Diamond, Spade, Clover), Deck-Building Cards, Coin Bags, Gem Bags, Chests, Rainbows, and Fairies.  \n- Score System: Player performance is rewarded with a score that translates into extra credits or coins for an engaging reward loop.  \n- Poker Deck Mechanic: Alongside collecting loot during rounds, players can create card series for added scores and strategy.  \n- Multiplayer Focus: Socially interactiv",
-  "win_chance": 0.005,
-  "expected_value": 6.25,
-  "tier": "REJECTED",
-  "why_fail": [
-   "odds too low (~0.5% chance)"
-  ],
-  "notes": [
-   "183 competitors: low odds",
+   "priced in GBP: converted to USD, double-check",
    "Freelancer: never move chat/payment off-platform; pay only via milestone"
   ]
  }
