@@ -29,13 +29,14 @@ def src_superteam():
         except Exception as e:
             print("superteam err", e, file=sys.stderr); continue
         for d in data:
+            if d.get("type") != "project": continue   # bounties = contests: winner picked later, no instant pay
             if d.get("token") not in ("USDC", "USDT", "USDG"):  # only stablecoins = real dollars
                 continue
             amt = d.get("rewardAmount") or d.get("maxRewardAsk") or 0
             subs = (d.get("_count") or {}).get("Submission", 0)
             out.append(dict(
                 source="Superteam Earn", id=d["id"], title=d["title"], pay=float(amt),
-                kind="bounty/contest" if t == "bounty" else "freelance project",
+                kind="freelance project",
                 url=f"https://superteam.fun/earn/listing/{d['slug']}",
                 deadline=d.get("deadline"), competition=subs,
                 sponsor=(d.get("sponsor") or {}).get("name"),
@@ -63,6 +64,7 @@ def src_freelancer():
         bids = (p.get("bid_stats") or {}).get("bid_count", 0)
         out.append(dict(
             source="Freelancer.com", id=str(p["id"]), title=p["title"], pay=round(lo, 2), pay_max=round(hi, 2),
+            currency=(p.get("currency") or {}).get("code","USD"), pay_hi_raw=hi,
             kind="freelance gig", url="https://www.freelancer.com/projects/" + p.get("seo_url", ""),
             deadline=None, competition=bids, sponsor=None, sponsor_verified=False,
             pay_note=f"budget ~${lo:.0f}-${hi:.0f} USD (often just Freelancer default tiers; real price is whatever the client accepts). Payment via Freelancer milestone/escrow.",
@@ -95,10 +97,15 @@ def src_github_bounties():
             fixed_pay=bool(m), payout_style="first merged PR"))
     return out
 
-SOURCES = [src_superteam, src_freelancer]  # src_github_bounties disabled: label is unverified, spam repo fills results
+SOURCES = [src_freelancer, src_superteam]  # src_github_bounties disabled: label is unverified, spam repo fills results
 
 # ---------- CERTIFICATION (strict, deterministic) ----------
-SCAM_TERMS = [r"pay (a )?(fee|deposit)", r"registration fee", r"send (me )?(gift ?card|crypto)", r"whatsapp", r"telegram me",
+SCAM_TERMS = [r"research papers?", r"political", r"(ticket|booking|tatkal|irctc|sneaker|appointment) (bot|software|automation|script)", r"tatkal", r"irctc",
+  r"bulk e?mail\w*", r"email (platform|blast)", r"mass (email|dm|message)", r"solana", r"web3", r"smart contract", r"contests?", r"competitions?", r"prizes?", r"winners?", r"challenges?", r"hackathons?", r"bount(y|ies)", r"giveaways?",
+  r"rev(enue)?.?share", r"royalt(y|ies)", r"equity", r"exposure", r"(free|unpaid|paid) (trial|test)", r"test (task|project|sample)",
+  r"paid (after|upon|once) (sales?|results?|launch|approval by)", r"per (sale|lead|signup|install)", r"performance.based",
+  r"pay(ment)? (is )?(pending|later|after \d+ (days|weeks|months))", r"net ?(30|45|60)", r"payment on (completion of )?the (project|campaign) ends",
+  r"sample (work|article|video)s? (first|required)", r"audition", r"pay (a )?(fee|deposit)", r"registration fee", r"send (me )?(gift ?card|crypto)", r"whatsapp", r"telegram me",
   r"outside (of )?(the )?(platform|freelancer)", r"western union", r"cash ?app", r"zelle", r"investments?", r"forex",
   r"crypto (trading|investment)", r"bank (login|details)", r"ssn", r"passport", r"bet(ting)?", r"casino", r"gambling",
   r"adult", r"nsfw", r"fake (review|account)s?", r"buy\w* .{0,20}(accounts|followers)", r"recover\w*\W+(\w+\W+){0,4}(account|password)s?",
@@ -133,6 +140,10 @@ def certify(it):
     if it["pay"] < MIN_PAY: why_fail.append(f"pay ${it['pay']:.0f} is under the ${MIN_PAY:.0f} minimum")
     if not it.get("platform_terms"): why_fail.append("no written payout amount")
     if it.get("paid_upfront"): why_fail.append("asks for upfront payment")
+    if it["source"] == "Freelancer.com" and it.get("currency", "USD") != "USD":
+        notes.append(f"priced in {it['currency']}: converted to USD, double-check")
+        if it["pay"] > 500: why_fail.append("non-USD price converts to a suspiciously big amount (likely typo)")
+    if it["source"] == "Freelancer.com" and it["pay"] > 2000: why_fail.append("pay over $2,000 for a quick gig: likely typo or too big")
     if it.get("nda"): why_fail.append("NDA/hidden project (can't verify)")
     if it.get("winners_announced"): why_fail.append("winners already announced")
     ok, why = laptop_ok(it)
@@ -167,50 +178,73 @@ def certify(it):
 
 def notes_has_risk(notes): return any("verify the Algora" in n for n in notes)
 
-# ---------- AI SECOND CHECK (optional, free Gemini tier) ----------
-def ai_check(items):
+# ---------- AI SECOND CHECK (batched) + PROPOSAL DRAFTS ----------
+def gemini(prompt, tries=4):
     key = os.environ.get("GEMINI_API_KEY")
-    if not key or not items: return
-    model = os.environ.get("GEMINI_MODEL", "gemini-3.6-flash")
-    for it in items:
-        prompt = ("You are a strict scam/fit checker. A person at a laptop wants quick paid online jobs of $10+ "
-                  "with written payout terms and no upfront cost. Judge this listing. Reply JSON only: "
-                  '{"verdict":"ok|risky|scam","laptop_ai_doable":true|false,"minutes_to_finish":int,"reason":"<=25 words"}. laptop_ai_doable = a person at a laptop with AI tools can fully finish it with no physical work, license, or special degree.\n'
-                  + json.dumps({k: it.get(k) for k in ("title", "source", "pay", "kind", "pay_note", "description", "competition")}))
-        body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
-                           "generationConfig": {"responseMimeType": "application/json"}}).encode()
-        txt = None
-        for attempt in range(4):   # Google sometimes answers 503 (busy): wait and retry
+    models = [os.environ.get("GEMINI_MODEL", "gemini-3.6-flash"), "gemini-3.5-flash-lite"]
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                       "generationConfig": {"responseMimeType": "application/json"}}).encode()
+    err = ""
+    for model in models:
+        for attempt in range(tries):
             try:
                 req = urllib.request.Request(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
                     data=body, headers={"Content-Type": "application/json"})
-                with urllib.request.urlopen(req, timeout=40) as r:
-                    txt = json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"]
-                break
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    return json.loads(json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"]), ""
             except Exception as e:
-                err = str(e)[:80]
-                time.sleep(10 * (attempt + 1))
-        if txt is None:
-            it["ai"] = {"verdict": "unchecked", "reason": f"AI check failed: {err}"}
-            if it["tier"] == "VERIFIED": it["tier"] = "MAYBE"   # never VERIFIED without the second check
-            continue
-        try:
-            it["ai"] = json.loads(txt)
-            if it["ai"].get("laptop_ai_doable") is False: it["tier"] = "REJECTED"; it["why_fail"].append("AI check: not doable from a laptop")
-            elif it["ai"].get("verdict") == "scam": it["tier"] = "REJECTED"; it["why_fail"].append("AI check: scam - " + it["ai"].get("reason", ""))
-            elif it["ai"].get("verdict") == "risky" and it["tier"] == "VERIFIED": it["tier"] = "MAYBE"
-            elif it["ai"].get("verdict") == "ok" and it["tier"] == "MAYBE" and it["win_chance"] >= 0.05 and it["source"] == "Freelancer.com": it["tier"] = "VERIFIED"
-        except Exception as e:
-            it["ai"] = {"verdict": "unchecked", "reason": f"bad AI reply: {e}"[:80]}
-            if it["tier"] == "VERIFIED": it["tier"] = "MAYBE"
-        time.sleep(5)  # stay under free-tier rate limit
+                err = str(e)[:80]; time.sleep(8 * (attempt + 1))
+    return None, err
+
+def slim(i, n):
+    return {"i": n, "title": i["title"], "source": i["source"], "pay_usd": i["pay"], "currency": i.get("currency", "USD"),
+            "competition": i["competition"], "description": (i.get("description") or "")[:600]}
+
+def ai_check(items, batch=8):
+    if not os.environ.get("GEMINI_API_KEY") or not items: return
+    for b in range(0, len(items), batch):
+        chunk = items[b:b + batch]
+        prompt = ("You are a strict checker for quick paid online jobs. The worker sits at a laptop with AI tools, wants a FIXED price "
+                  "job of $10+ paid right when the work is delivered (within ~7 days), NO contests, NO prizes, NO revenue share, NO commission, "
+                  "NO trial/test work, NO pay-later, no scams, nothing that breaks a website's terms, no academic cheating, no spam. "
+                  "For EACH job reply with a JSON array of objects "
+                  '{"i":int,"verdict":"ok|risky|scam","laptop_ai_doable":bool,"pays_on_delivery":bool,"pay_looks_real":bool,"minutes_to_finish":int,"reason":"<=20 words"}. '
+                  "pays_on_delivery is TRUE only if it reads like a normal fixed-price job paid when delivered. pay_looks_real is FALSE if the budget looks like a typo.\n"
+                  + json.dumps([slim(i, n) for n, i in enumerate(chunk)]))
+        res, err = gemini(prompt)
+        by = {r.get("i"): r for r in res} if isinstance(res, list) else {}
+        for n, it in enumerate(chunk):
+            r = by.get(n)
+            if not r:
+                it["ai"] = {"verdict": "unchecked", "reason": f"AI check failed: {err or 'no answer'}"}
+                if it["tier"] == "VERIFIED": it["tier"] = "MAYBE"
+                continue
+            it["ai"] = r
+            if r.get("verdict") == "scam": it["tier"] = "REJECTED"; it["why_fail"].append("AI check: scam - " + str(r.get("reason", "")))
+            elif r.get("pays_on_delivery") is False: it["tier"] = "REJECTED"; it["why_fail"].append("AI check: payment not clearly on delivery")
+            elif r.get("laptop_ai_doable") is False: it["tier"] = "REJECTED"; it["why_fail"].append("AI check: not doable from a laptop")
+            elif r.get("pay_looks_real") is False: it["tier"] = "REJECTED"; it["why_fail"].append("AI check: pay looks like a typo")
+            elif r.get("verdict") == "ok" and r.get("pays_on_delivery") is True and it["win_chance"] >= 0.05 and it["source"] == "Freelancer.com": it["tier"] = "VERIFIED"
+            elif it["tier"] == "VERIFIED" and r.get("verdict") != "ok": it["tier"] = "MAYBE"
+        time.sleep(6)
+
+def draft_proposals(items):
+    if not os.environ.get("GEMINI_API_KEY") or not items: return
+    prompt = ("Write a short bid message (max 110 words) for each job, from a freelancer. Rules: honest, specific to the job, no invented "
+              "credentials or past clients, use [LINK TO MY SAMPLE] where a sample goes, state a delivery time, ask ONE useful question, "
+              "and say you start once a milestone for the full amount is funded. Friendly, plain English, no hype. Do not mention AI. "
+              'Reply JSON array of {"i":int,"proposal":"..."}.\n' + json.dumps([slim(i, n) for n, i in enumerate(items)]))
+    res, err = gemini(prompt)
+    for r in (res if isinstance(res, list) else []):
+        if isinstance(r.get("i"), int) and 0 <= r["i"] < len(items): items[r["i"]]["proposal"] = r.get("proposal")
 
 # ---------- REPORT ----------
 def esc(s): return (str(s) or "").replace("&", "&amp;").replace("<", "&lt;")
 
 def render(items, counts):
-    good = [i for i in items if i["tier"] in ("VERIFIED", "MAYBE")]
+    good = [i for i in items if i["tier"] in ("VERIFIED", "MAYBE") and (i.get("ai") or {}).get("verdict") == "ok"]
+    unchecked = [i for i in items if i["tier"] in ("VERIFIED", "MAYBE") and (i.get("ai") or {}).get("verdict") != "ok"]
     good.sort(key=lambda i: (i["tier"] != "VERIFIED", -i["expected_value"]))
     rej = [i for i in items if i["tier"] == "REJECTED"]
     h = [f"<h2>Money scan {datetime.now().strftime('%a %b %d')}</h2>",
@@ -227,7 +261,9 @@ def render(items, counts):
                  + (f" &middot; {i['hours_left']}h left" if i.get('hours_left') else "") + "<br>"
                  f"<small>{esc(i['pay_note'])}<br>" + "<br>".join("&bull; " + esc(n) for n in i["notes"]) +
                  (f"<br>AI: {esc(ai.get('verdict'))}, ~{ai.get('minutes_to_finish','?')} min: {esc(ai.get('reason',''))}" if ai else "") +
-                 "</small></div>")
+                 "</small>" + (f"<details open><summary><b>Ready-to-send bid (edit the [LINK])</b></summary><pre style='white-space:pre-wrap;font-family:inherit'>{esc(i['proposal'])}</pre></details>" if i.get("proposal") else "") + "</div>")
+    if unchecked: h.append(f"<p><small>{len(unchecked)} more jobs passed the filters but the AI second check did not confirm them, so they are not shown.</small></p>")
+    h.append("<p style='background:#fff3cd;padding:8px;border-radius:6px'><b>Get-paid rule:</b> on Freelancer, do NOT start until the client has created AND funded a milestone (you will see it as 'funded' in the project). Deliver, request release, and the money is yours. Never accept payment or chat outside the platform. Payment time is not guaranteed by the data; the client releases it.</p>")
     h.append("<details><summary>Rejected (top 15, why)</summary><ul>")
     for i in sorted(rej, key=lambda i: -i["pay"])[:15]:
         h.append(f"<li>${i['pay']:.0f} {esc(i['title'][:70])}: {esc('; '.join(i['why_fail']))}</li>")
@@ -254,7 +290,11 @@ def main():
         if i["id"] in seen or key in seen: continue
         seen.add(i["id"]); seen.add(key); uniq.append(i)
     for i in uniq: certify(i)
-    ai_check([i for i in uniq if i["tier"] in ("VERIFIED", "MAYBE")][:12])
+    cand = sorted([i for i in uniq if i["tier"] in ("VERIFIED", "MAYBE")], key=lambda i: (i["tier"] != "VERIFIED", -i["expected_value"]))
+    ai_check(cand)
+    top = sorted([i for i in uniq if i["tier"] in ("VERIFIED", "MAYBE") and (i.get("ai") or {}).get("verdict") == "ok"],
+                 key=lambda i: (i["tier"] != "VERIFIED", -i["expected_value"]))[:5]
+    draft_proposals(top)
     html = render(uniq, counts)
     open("report.html", "w").write(html)
     json.dump(uniq, open("last_scan.json", "w"), indent=1)
