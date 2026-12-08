@@ -105,7 +105,7 @@ SCAM_TERMS = [r"research papers?", r"political", r"(ticket|booking|tatkal|irctc|
   r"rev(enue)?.?share", r"royalt(y|ies)", r"equity", r"exposure", r"(free|unpaid|paid) (trial|test)", r"test (task|project|sample)",
   r"paid (after|upon|once) (sales?|results?|launch|approval by)", r"per (sale|lead|signup|install)", r"performance.based",
   r"pay(ment)? (is )?(pending|later|after \d+ (days|weeks|months))", r"net ?(30|45|60)", r"payment on (completion of )?the (project|campaign) ends",
-  r"sample (work|article|video)s? (first|required)", r"audition", r"pay (a )?(fee|deposit)", r"registration fee", r"send (me )?(gift ?card|crypto)", r"whatsapp", r"telegram me",
+  r"sample (work|video)s? (first|required)", r"audition", r"pay (a )?(fee|deposit)", r"registration fee", r"send (me )?(gift ?card|crypto)", r"whatsapp", r"telegram me",
   r"outside (of )?(the )?(platform|freelancer)", r"western union", r"cash ?app", r"zelle", r"investments?", r"forex",
   r"crypto (trading|investment)", r"bank (login|details)", r"ssn", r"passport", r"bet(ting)?", r"casino", r"gambling",
   r"adult", r"nsfw", r"fake (review|account)s?", r"buy\w* .{0,20}(accounts|followers)", r"recover\w*\W+(\w+\W+){0,4}(account|password)s?",
@@ -119,19 +119,26 @@ SCAM_TERMS = [r"research papers?", r"political", r"(ticket|booking|tatkal|irctc|
   r"apply to \d+", r"outreach", r"cold (call|email)", r"call (center|outreach)", r"dm (people|users)", r"engagement (pod|farm)"]
 SCAM = re.compile(r"\b(" + "|".join(SCAM_TERMS) + r")\b", re.I)
 
-DOABLE = re.compile(r"\b(writ\w*|article|blog|copy\w*|content|translat\w*|transcri\w*|data entry|research|summar\w*|proofread\w*|edit\w*|seo|"
-  r"social media|thread|script|captions?|newsletter|email (copy|sequence)|spreadsheet|excel|google sheets?|scrap\w*|automat\w*|"
+DOABLE = re.compile(r"\b(pdf|word|docx?|convert\w*|conversion|ocr|reformat\w*|format\w*|clean ?up|deduplicat\w*|list building|lead list|data collection|data cleaning|copy.?paste|web research|excel|csv|json|xml|resize|batch|tagging|labell?ing|categoriz\w*|translat\w*|transcri\w*|data entry|article|translat\w*|transcri\w*|data entry|research|seo|"
+  r"spreadsheet|excel|google sheets?|scrap\w*|automat\w*|"
   r"python|javascript|react|website|landing page|chatbot|bot|api|plugin|wordpress|shopify|logo|banner|thumbnail|"
-  r"presentation|slides|powerpoint|resume|cv|product descriptions?|listing|virtual assistant|prompt|ai)\b", re.I)
+  r"presentation|slides|powerpoint|listing|virtual assistant|ai)\b", re.I)
 PHYSICAL = re.compile(r"\b(draft(ing|er)|electrical|diagrams?|schematics?|hypnosis|meditation|music production|audio production|sound design|songs?|tracks?|voice.?over|mixing|mastering|medical|legal|lawyer|tax|accounting|bookkeeping|nursing|therapy|dress|sewing|fashion|music(ian)?|oud|singer|dj|keynote|speaker|speech|on.?site|in.?person|physical|"
   r"print(ed|ing)?|resin|furniture|construction|architect\w*|barndominium|structural|blueprint|cad|solidworks|autocad|revit|"
   r"3d print\w*|photograph\w*|videograph\w*|filming|delivery|driver|mechanic\w*|plumb\w*|electrician|cleaning|"
   r"data ?center layout|engineer(ing)? review|floor ?plan|interior)\b", re.I)
 
+WRITING = re.compile(r"\b(writ(e|er|ers|ing|ten)|copy ?writ\w*|copy|article|articles|blog|blogs|content (writ|creat|manag)\w*|ghost ?writ\w*|"
+  r"script ?writ\w*|captions?|newsletters?|product descriptions?|descriptions?|ebook|e-book|proofread\w*|editing (text|articles?)|"
+  r"rewrit\w*|paraphras\w*|essays?|resume|cv|cover letter|press release|social media (posts?|content|manager)|threads?|"
+  r"seo (content|article)|story|stories|poem|lyrics|speech|course (content|creation|outline)|curriculum|lesson|lectures?|notes)\b", re.I)
+
 def laptop_ok(it):
     if it["source"] == "Superteam Earn": return True, ""   # all digital
+    if WRITING.search(it["title"]): return False, "writing job (Mike: no writing)"
     txt = it["title"] + " " + (it.get("description") or "")
     if PHYSICAL.search(it["title"]) or len(PHYSICAL.findall(txt)) >= 2: return False, "needs physical/in-person/special-license work"
+    if len(WRITING.findall(txt)) >= 3: return False, "mostly a writing job (Mike: no writing)"
     if not DOABLE.search(txt): return False, "not clearly a laptop + AI task"
     return True, ""
 
@@ -209,7 +216,7 @@ def ai_check(items, batch=8):
                   "job of $10+ paid right when the work is delivered (within ~7 days), NO contests, NO prizes, NO revenue share, NO commission, "
                   "NO trial/test work, NO pay-later, NO work needing professional expertise, a license, engineering/medical/legal skill, or specialist audio/music/CAD tools, no scams, nothing that breaks a website's terms, no academic cheating, no spam. "
                   "For EACH job reply with a JSON array of objects "
-                  '{"i":int,"verdict":"ok|risky|scam","laptop_ai_doable":bool,"pays_on_delivery":bool,"pay_looks_real":bool,"minutes_to_finish":int,"reason":"<=20 words"}. '
+                  '{"i":int,"verdict":"ok|risky|scam","laptop_ai_doable":bool,"pays_on_delivery":bool,"pay_looks_real":bool,"ai_can_produce_deliverable":bool,"is_writing_job":bool,"minutes_to_finish":int,"reason":"<=20 words"}. '
                   "pays_on_delivery is TRUE only if it reads like a normal fixed-price job paid when delivered. pay_looks_real is FALSE if the budget looks like a typo.\n"
                   + json.dumps([slim(i, n) for n, i in enumerate(chunk)]))
         res, err = gemini(prompt)
@@ -223,9 +230,11 @@ def ai_check(items, batch=8):
             it["ai"] = r
             if r.get("verdict") == "scam": it["tier"] = "REJECTED"; it["why_fail"].append("AI check: scam - " + str(r.get("reason", "")))
             elif r.get("pays_on_delivery") is False: it["tier"] = "REJECTED"; it["why_fail"].append("AI check: payment not clearly on delivery")
+            elif r.get("is_writing_job") is True: it["tier"] = "REJECTED"; it["why_fail"].append("AI check: writing job (Mike: no writing)")
+            elif r.get("ai_can_produce_deliverable") is False: it["tier"] = "REJECTED"; it["why_fail"].append("AI check: AI cannot produce the finished work by itself")
             elif r.get("laptop_ai_doable") is False: it["tier"] = "REJECTED"; it["why_fail"].append("AI check: not doable from a laptop")
             elif r.get("pay_looks_real") is False: it["tier"] = "REJECTED"; it["why_fail"].append("AI check: pay looks like a typo")
-            elif r.get("verdict") == "ok" and r.get("pays_on_delivery") is True and it["win_chance"] >= 0.05 and it["source"] == "Freelancer.com": it["tier"] = "VERIFIED"
+            elif r.get("verdict") == "ok" and r.get("pays_on_delivery") is True and r.get("ai_can_produce_deliverable") is True and it["win_chance"] >= 0.05 and it["source"] == "Freelancer.com": it["tier"] = "VERIFIED"
             elif it["tier"] == "VERIFIED" and r.get("verdict") != "ok": it["tier"] = "MAYBE"
         time.sleep(6)
 
